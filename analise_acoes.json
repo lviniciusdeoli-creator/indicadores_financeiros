@@ -2,7 +2,7 @@
   "_metadados": {
     "script": "Análise Fundamentalista de Ações",
     "versao": "1.1",
-    "data_execucao": "2026-12-06 18:57:14",
+    "data_execucao": "2026-12-08 00:07:30",
     "total_ativos": 21,
     "sucesso": 21,
     "falhas": 0,
@@ -46,20 +46,20 @@
         "resumo_negocio": "Banco do Brasil S.A., together with its subsidiaries, provides banking products and services for individuals, companies, and public sectors in Brazil and internationally. The company operates through Banking, Investments, Fund Management, Insurance (including insurance, private pension funds and capitalization) and Electronic Payments segments. Its Banking segment offers various products and services, including deposits, loans, and other services to retail, wholesale, and public sectors. This segment also engages in the business with micro-entrepreneurs and other activities through banking correspondents. Its Investments segment engages in the structuring and distribution of debt and equity instruments in the primary and secondary markets; and provision of financial services. The company's Fund Management segment is involved in the purchase, sale, and custody of securities and portfolio management; and the structuring, organization, and management of investment funds and clubs. Its Insurance segment provides life, property, and automobile insurance products, as well as private pension and capitalization plans. The company's Electronic Payment segment provides capture, transmission, processing, and financial settlement services for electronic payment transactions. Its Other segment engages in the provision of credit recovery and consortium management services. This segment is also involved in the development, manufacturing, sale, rental, and integration of digital electronic systems, peripherals, programs, inputs, and computing supplies. The company was incorporated in 1808 and is headquartered in Brasília, Brazil."
       },
       "meta": {
-        "data_coleta": "2026-12-06 18:57:03",
+        "data_coleta": "2026-12-08 00:07:19",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 15.33,
-        "pe_ratio_trailing": 7.9430056,
-        "pe_ratio_forward": 5.1487527,
-        "pb_ratio": 0.48047388,
-        "ps_ratio": 1.2341344,
+        "preco_atual": 15.04,
+        "pe_ratio_trailing": 7.7927465,
+        "pe_ratio_forward": 5.051353,
+        "pb_ratio": 0.4713847,
+        "ps_ratio": 1.2107881,
         "ev_ebitda": null,
-        "ev_receita": 13.407,
+        "ev_receita": 13.383,
         "eps_ttm": 1.93,
         "eps_forward": 2.97742,
-        "dividend_yield_ttm_pct": 0.91,
+        "dividend_yield_ttm_pct": 0.93,
         "dividendo_por_acao": 0.14,
         "payout_ratio_pct": 10.89,
         "peg_ratio": 4.41
@@ -92,13 +92,13 @@
         "operating_cash_flow_bi": 32.939
       },
       "mercado": {
-        "market_cap_bi": 87.518,
-        "enterprise_value_bi": 950.714,
+        "market_cap_bi": 85.862,
+        "enterprise_value_bi": 949.058,
         "acoes_em_circulacao_bi": 5.709,
         "float_acoes_bi": 2.588,
         "beta": 0.374,
         "52w_max": 27.81,
-        "52w_min": 0.0,
+        "52w_min": 14.02,
         "media_50d": 19.153,
         "media_200d": 20.943,
         "volume_medio_30d": 55593632,
@@ -110,7 +110,7 @@
         "anual": [
           {
             "periodo": "2025-12-31",
-            "receita_total_mi": 147119.63,
+            "receita_total_mi": null,
             "lucro_bruto_mi": null,
             "ebitda_mi": null,
             "lucro_liquido_mi": 13698.12,
@@ -119,7 +119,7 @@
           },
           {
             "periodo": "2024-12-31",
-            "receita_total_mi": 144836.57,
+            "receita_total_mi": null,
             "lucro_bruto_mi": null,
             "ebitda_mi": null,
             "lucro_liquido_mi": 26358.86,
@@ -128,7 +128,7 @@
           },
           {
             "periodo": "2023-12-31",
-            "receita_total_mi": 125465.94,
+            "receita_total_mi": null,
             "lucro_bruto_mi": null,
             "ebitda_mi": null,
             "lucro_liquido_mi": 29860.97,
@@ -137,7 +137,7 @@
           },
           {
             "periodo": "2022-12-31",
-            "receita_total_mi": 123248.27,
+            "receita_total_mi": null,
             "lucro_bruto_mi": null,
             "ebitda_mi": null,
             "lucro_liquido_mi": 31112.24,
@@ -157,7 +157,7 @@
         "trimestral": [
           {
             "periodo": "2026-06-30",
-            "receita_total_mi": 37385.64,
+            "receita_total_mi": null,
             "lucro_bruto_mi": null,
             "ebitda_mi": null,
             "lucro_liquido_mi": 2397.64,
@@ -166,7 +166,7 @@
           },
           {
             "periodo": "2026-03-31",
-            "receita_total_mi": 34743.74,
+            "receita_total_mi": null,
             "lucro_bruto_mi": null,
             "ebitda_mi": null,
             "lucro_liquido_mi": 2397.16,
@@ -175,7 +175,7 @@
           },
           {
             "periodo": "2025-12-31",
-            "receita_total_mi": 41015.62,
+            "receita_total_mi": null,
             "lucro_bruto_mi": null,
             "ebitda_mi": null,
             "lucro_liquido_mi": 5239.94,
@@ -184,7 +184,7 @@
           },
           {
             "periodo": "2025-09-30",
-            "receita_total_mi": 35419.53,
+            "receita_total_mi": null,
             "lucro_bruto_mi": null,
             "ebitda_mi": null,
             "lucro_liquido_mi": 2237.3,
@@ -193,7 +193,7 @@
           },
           {
             "periodo": "2025-06-30",
-            "receita_total_mi": 34758.17,
+            "receita_total_mi": null,
             "lucro_bruto_mi": null,
             "ebitda_mi": null,
             "lucro_liquido_mi": 2782.08,
@@ -216,20 +216,20 @@
         "resumo_negocio": "Itaú Unibanco Holding S.A. provides various financial products and services to personal and corporate customers in Brazil and internationally. It operates through three segments: Retail Business, Wholesale Business and Activities with the Market + Corporation. The company offers current accounts; funds management; payments and collections; loans; credit and debit cards; investment and commercial banking services; real estate lending and financing services; economic, financial and brokerage advisory; and leasing and foreign exchange services. The company also provides non-life insurance products covering loss, damage, or liability for objects or people, as well as life insurance products covering death and personal accidents. It serves retail customers, account and non-account holders, individuals and legal entities, high income clients, microenterprises, and small companies, as well as middle-market companies and high net worth institutional clients. The company was formerly known as Itaú Unibanco Banco Múltiplo S.A. and changed its name to Itaú Unibanco Holding S.A. in April 2009. The company was incorporated in 1924 and is headquartered in São Paulo, Brazil. Itaú Unibanco Holding S.A. is a subsidiary of IUPAR - Itaú Unibanco Participações S.A."
       },
       "meta": {
-        "data_coleta": "2026-12-06 18:57:04",
+        "data_coleta": "2026-12-08 00:07:19",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 40.81,
-        "pe_ratio_trailing": 9.647755,
-        "pe_ratio_forward": 8.192099,
-        "pb_ratio": 1.9619249,
-        "ps_ratio": 3.057678,
+        "preco_atual": 39.79,
+        "pe_ratio_trailing": 9.40662,
+        "pe_ratio_forward": 7.987346,
+        "pb_ratio": 1.9128888,
+        "ps_ratio": 2.9812546,
         "ev_ebitda": null,
-        "ev_receita": 7.006,
+        "ev_receita": 6.93,
         "eps_ttm": 4.23,
         "eps_forward": 4.98163,
-        "dividend_yield_ttm_pct": 0.54,
+        "dividend_yield_ttm_pct": 0.55,
         "dividendo_por_acao": 0.22,
         "payout_ratio_pct": 72.25,
         "peg_ratio": 0.96
@@ -262,13 +262,13 @@
         "operating_cash_flow_bi": -48.15
       },
       "mercado": {
-        "market_cap_bi": 449.809,
-        "enterprise_value_bi": 1030.703,
+        "market_cap_bi": 438.566,
+        "enterprise_value_bi": 1019.46,
         "acoes_em_circulacao_bi": 5.404,
         "float_acoes_bi": 5.85,
         "beta": 0.147,
         "52w_max": 50.85,
-        "52w_min": 0.0,
+        "52w_min": 37.35,
         "media_50d": 43.5344,
         "media_200d": 42.38465,
         "volume_medio_30d": 33411944,
@@ -280,7 +280,7 @@
         "anual": [
           {
             "periodo": "2025-12-31",
-            "receita_total_mi": 165243.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": null,
             "ebitda_mi": null,
             "lucro_liquido_mi": 44857.0,
@@ -289,7 +289,7 @@
           },
           {
             "periodo": "2024-12-31",
-            "receita_total_mi": 158568.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": null,
             "ebitda_mi": null,
             "lucro_liquido_mi": 41085.0,
@@ -298,7 +298,7 @@
           },
           {
             "periodo": "2023-12-31",
-            "receita_total_mi": 148380.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": null,
             "ebitda_mi": null,
             "lucro_liquido_mi": 33105.0,
@@ -307,7 +307,7 @@
           },
           {
             "periodo": "2022-12-31",
-            "receita_total_mi": 136376.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": null,
             "ebitda_mi": null,
             "lucro_liquido_mi": 29207.0,
@@ -327,7 +327,7 @@
         "trimestral": [
           {
             "periodo": "2026-09-30",
-            "receita_total_mi": 45938.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": null,
             "ebitda_mi": null,
             "lucro_liquido_mi": 12227.0,
@@ -336,7 +336,7 @@
           },
           {
             "periodo": "2026-06-30",
-            "receita_total_mi": 43954.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": null,
             "ebitda_mi": null,
             "lucro_liquido_mi": 11979.0,
@@ -345,7 +345,7 @@
           },
           {
             "periodo": "2026-03-31",
-            "receita_total_mi": 41132.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": null,
             "ebitda_mi": null,
             "lucro_liquido_mi": 11636.0,
@@ -354,7 +354,7 @@
           },
           {
             "periodo": "2025-12-31",
-            "receita_total_mi": 42119.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": null,
             "ebitda_mi": null,
             "lucro_liquido_mi": 11907.0,
@@ -363,7 +363,7 @@
           },
           {
             "periodo": "2025-09-30",
-            "receita_total_mi": 42165.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": null,
             "ebitda_mi": null,
             "lucro_liquido_mi": 11306.0,
@@ -395,20 +395,20 @@
         "resumo_negocio": "BB Seguridade Participações S.A., through its subsidiaries operates in the insurance, pension plans, and bonds, businesses in Brazil. The company operates through two segments, Insurance and Brokerage. The Insurance segment offers insurance products and services, including life, property and vehicle insurance, property insurance, rural, special risks and financial, transport, hulls, and housing people, as well as supplementary pension, dental, and capitalization plans. Its Brokerage segment engages in the brokerage and administration, implementation, promotion, and viability of insurance businesses in the basic, life, and capitalization sectors, as well as open pension plans and dental plans. The company was founded in 1981 and is headquartered in Brasília, Brazil. BB Seguridade Participações S.A. operates as a subsidiary of Banco do Brasil S.A."
       },
       "meta": {
-        "data_coleta": "2026-12-06 18:57:04",
+        "data_coleta": "2026-12-08 00:07:20",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 35.6,
-        "pe_ratio_trailing": 7.5105486,
-        "pe_ratio_forward": 8.186505,
-        "pb_ratio": 5.127466,
-        "ps_ratio": 6.6358066,
+        "preco_atual": 35.46,
+        "pe_ratio_trailing": 7.6919737,
+        "pe_ratio_forward": 8.154311,
+        "pb_ratio": 5.107302,
+        "ps_ratio": 6.609711,
         "ev_ebitda": 6.483,
         "ev_receita": 6.197,
-        "eps_ttm": 4.74,
+        "eps_ttm": 4.61,
         "eps_forward": 4.34862,
-        "dividend_yield_ttm_pct": 12.89,
+        "dividend_yield_ttm_pct": 12.94,
         "dividendo_por_acao": 4.59,
         "payout_ratio_pct": 96.84,
         "peg_ratio": 0.36
@@ -441,13 +441,13 @@
         "operating_cash_flow_bi": 3.271
       },
       "mercado": {
-        "market_cap_bi": 69.108,
+        "market_cap_bi": 68.837,
         "enterprise_value_bi": 64.54,
         "acoes_em_circulacao_bi": 1.941,
         "float_acoes_bi": 0.616,
         "beta": 0.061,
         "52w_max": 44.34,
-        "52w_min": 0.0,
+        "52w_min": 33.02,
         "media_50d": 39.4284,
         "media_200d": 37.81065,
         "volume_medio_30d": 7618514,
@@ -459,7 +459,7 @@
         "anual": [
           {
             "periodo": "2025-12-31",
-            "receita_total_mi": 6136.48,
+            "receita_total_mi": null,
             "lucro_bruto_mi": null,
             "ebitda_mi": null,
             "lucro_liquido_mi": 9017.33,
@@ -468,7 +468,7 @@
           },
           {
             "periodo": "2024-12-31",
-            "receita_total_mi": 5539.52,
+            "receita_total_mi": null,
             "lucro_bruto_mi": null,
             "ebitda_mi": null,
             "lucro_liquido_mi": 8703.35,
@@ -477,7 +477,7 @@
           },
           {
             "periodo": "2023-12-31",
-            "receita_total_mi": 5068.59,
+            "receita_total_mi": null,
             "lucro_bruto_mi": null,
             "ebitda_mi": null,
             "lucro_liquido_mi": 7947.2,
@@ -486,7 +486,7 @@
           },
           {
             "periodo": "2022-12-31",
-            "receita_total_mi": 4643.61,
+            "receita_total_mi": null,
             "lucro_bruto_mi": null,
             "ebitda_mi": null,
             "lucro_liquido_mi": 6196.41,
@@ -506,7 +506,7 @@
         "trimestral": [
           {
             "periodo": "2026-09-30",
-            "receita_total_mi": 1579.21,
+            "receita_total_mi": null,
             "lucro_bruto_mi": null,
             "ebitda_mi": null,
             "lucro_liquido_mi": 2333.32,
@@ -515,7 +515,7 @@
           },
           {
             "periodo": "2026-06-30",
-            "receita_total_mi": 1485.74,
+            "receita_total_mi": null,
             "lucro_bruto_mi": null,
             "ebitda_mi": null,
             "lucro_liquido_mi": 2412.73,
@@ -524,7 +524,7 @@
           },
           {
             "periodo": "2026-03-31",
-            "receita_total_mi": 1601.38,
+            "receita_total_mi": null,
             "lucro_bruto_mi": null,
             "ebitda_mi": null,
             "lucro_liquido_mi": 2139.44,
@@ -533,7 +533,7 @@
           },
           {
             "periodo": "2025-12-31",
-            "receita_total_mi": 1510.68,
+            "receita_total_mi": null,
             "lucro_bruto_mi": null,
             "ebitda_mi": null,
             "lucro_liquido_mi": 2302.8,
@@ -542,7 +542,7 @@
           },
           {
             "periodo": "2025-06-30",
-            "receita_total_mi": 1498.21,
+            "receita_total_mi": null,
             "lucro_bruto_mi": null,
             "ebitda_mi": null,
             "lucro_liquido_mi": 2415.91,
@@ -574,20 +574,20 @@
         "resumo_negocio": "WEG S.A. produces and sells capital goods in Brazil and internationally. The company offers electric motors, generators, and transformers; reducers and gearmotors; hydraulic and steam turbines; frequency converters, starters engines and switching devices; control and protection of electrical circuits for industrial automation; sockets and switches; and solutions for electric traction of heavy vehicles, utility and locomotives, and electric propulsion of naval transport. It also provides solutions for generating renewable and distributed energy, in small hydroelectric plants, biomass, wind and solar; solutions for industry; UPSs and alternators for generator sets; substations electrical, conventional and mobile; industrial electronic systems; industrial paints, varnishes, and paints for automotive repainting. WEG S.A. was founded in 1961 and is headquartered in Jaraguá do Sul, Brazil."
       },
       "meta": {
-        "data_coleta": "2026-12-06 18:57:05",
+        "data_coleta": "2026-12-08 00:07:20",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 49.59,
-        "pe_ratio_trailing": 33.28188,
-        "pe_ratio_forward": 26.800915,
-        "pb_ratio": 10.426829,
-        "ps_ratio": 5.1098704,
+        "preco_atual": 49.1,
+        "pe_ratio_trailing": 32.95302,
+        "pe_ratio_forward": 26.593582,
+        "pb_ratio": 10.323801,
+        "ps_ratio": 5.0593796,
         "ev_ebitda": 24.232,
         "ev_receita": 5.1,
         "eps_ttm": 1.49,
-        "eps_forward": 1.85031,
-        "dividend_yield_ttm_pct": 3.13,
+        "eps_forward": 1.84631,
+        "dividend_yield_ttm_pct": 3.16,
         "dividendo_por_acao": 1.55,
         "payout_ratio_pct": 111.23,
         "peg_ratio": 2.62
@@ -620,13 +620,13 @@
         "operating_cash_flow_bi": 6.085
       },
       "mercado": {
-        "market_cap_bi": 208.071,
+        "market_cap_bi": 206.015,
         "enterprise_value_bi": 207.689,
         "acoes_em_circulacao_bi": 4.196,
         "float_acoes_bi": 1.461,
         "beta": -0.039,
         "52w_max": 54.53,
-        "52w_min": 0.0,
+        "52w_min": 41.15,
         "media_50d": 49.4964,
         "media_200d": 47.63575,
         "volume_medio_30d": 12040570,
@@ -638,36 +638,36 @@
         "anual": [
           {
             "periodo": "2025-12-31",
-            "receita_total_mi": 40804.11,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 13681.63,
-            "ebitda_mi": 9328.33,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 6376.22,
             "lucro_operacional_mi": 7859.2,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2024-12-31",
-            "receita_total_mi": 37986.94,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 12813.84,
-            "ebitda_mi": 8887.72,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 6042.59,
             "lucro_operacional_mi": 7548.77,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2023-12-31",
-            "receita_total_mi": 32503.6,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 10800.86,
-            "ebitda_mi": 7368.9,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 5731.67,
             "lucro_operacional_mi": 6394.02,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2022-12-31",
-            "receita_total_mi": 29904.72,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 8695.49,
-            "ebitda_mi": 5759.56,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 4208.08,
             "lucro_operacional_mi": 4978.01,
             "pesquisa_desenv_mi": null
@@ -685,45 +685,45 @@
         "trimestral": [
           {
             "periodo": "2026-09-30",
-            "receita_total_mi": 10860.81,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 3570.49,
-            "ebitda_mi": 2662.85,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 1665.22,
             "lucro_operacional_mi": 2091.3,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2026-06-30",
-            "receita_total_mi": 10143.56,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 3372.57,
-            "ebitda_mi": 2792.71,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 1558.63,
             "lucro_operacional_mi": 1958.95,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2026-03-31",
-            "receita_total_mi": 9468.31,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 2995.82,
-            "ebitda_mi": 2206.21,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 1457.19,
             "lucro_operacional_mi": 1748.96,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2025-12-31",
-            "receita_total_mi": 10246.79,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 3481.48,
-            "ebitda_mi": 2440.49,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 1587.76,
             "lucro_operacional_mi": 1952.77,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2025-06-30",
-            "receita_total_mi": 10207.23,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 3435.58,
-            "ebitda_mi": 2835.64,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 1591.95,
             "lucro_operacional_mi": 2024.95,
             "pesquisa_desenv_mi": null
@@ -753,20 +753,20 @@
         "resumo_negocio": "Embraer S.A., together with its subsidiaries, engages in the design, development, manufacture, and sale of aircraft and systems worldwide. The company operates through Commercial Aviation; Defense & Security; Executive Aviation; Services & Support; and Other segments. The Commercial Aviation segment develops, produces, and sells commercial jets. The Defense & Security segment develops and produces military aircraft; and is involved in research and development of software and integrated information systems, communications, border monitoring and surveillance, space systems/satellites, and aircraft modernization services and services support, as well as command, control, communications, computer, intelligence, surveillance, and reconnaissance systems. The Executive Aviation segment develops, produces, and sells executive jets. The Service & Support segment provides field and technical support, flight operations solutions, aircraft modification, materials management, maintenance solutions, and training programs. The Other segment engages in the supply of structural parts and hydraulic systems; production of agricultural crop-spraying aircraft; development and certification of eVTOLs; creation of a maintenance and service network, and air traffic control system for eVTOLs; development and manufacture of electrical propulsion systems; cybersecurity; and software and technical products. Additionally, the company is involved in leasing of used aircraft; pilot, mechanic, and crew training; engineering services; retail trade, maintenance, and repair of computer products; information technology consulting, data processing, application service providers, and internet hosting; and fabrication of aircraft interiors. The company was formerly known as Embraer-Empresa Brasileira de Aeronáutica S.A. and changed its name to Embraer S.A. in November 2010. Embraer S.A. was founded in 1969 and is headquartered in São Paulo, Brazil."
       },
       "meta": {
-        "data_coleta": "2026-12-06 18:57:05",
+        "data_coleta": "2026-12-08 00:07:21",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 111.5,
-        "pe_ratio_trailing": 38.31615,
-        "pe_ratio_forward": 20.350899,
-        "pb_ratio": 4.3851023,
-        "ps_ratio": 1.7509956,
-        "ev_ebitda": 15.603,
-        "ev_receita": 1.782,
+        "preco_atual": 110.15,
+        "pe_ratio_trailing": 37.852234,
+        "pe_ratio_forward": 20.104498,
+        "pb_ratio": 4.3320093,
+        "ps_ratio": 1.7297953,
+        "ev_ebitda": 15.417,
+        "ev_receita": 1.761,
         "eps_ttm": 2.91,
         "eps_forward": 5.4788737,
-        "dividend_yield_ttm_pct": 1.0,
+        "dividend_yield_ttm_pct": 1.01,
         "dividendo_por_acao": 1.11,
         "payout_ratio_pct": 41.05,
         "peg_ratio": 1.26
@@ -799,13 +799,13 @@
         "operating_cash_flow_bi": 7.029
       },
       "mercado": {
-        "market_cap_bi": 79.369,
-        "enterprise_value_bi": 80.797,
+        "market_cap_bi": 78.408,
+        "enterprise_value_bi": 79.836,
         "acoes_em_circulacao_bi": 0.712,
         "float_acoes_bi": 0.672,
         "beta": 0.611,
         "52w_max": 116.78,
-        "52w_min": 0.0,
+        "52w_min": 68.08,
         "media_50d": 101.2012,
         "media_200d": 88.203,
         "volume_medio_30d": 6835111,
@@ -817,36 +817,36 @@
         "anual": [
           {
             "periodo": "2025-12-31",
-            "receita_total_mi": 7577.5,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 1328.7,
-            "ebitda_mi": 724.1,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 351.9,
             "lucro_operacional_mi": 608.5,
             "pesquisa_desenv_mi": 74.4
           },
           {
             "periodo": "2024-12-31",
-            "receita_total_mi": 6394.7,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 1153.1,
-            "ebitda_mi": 1013.1,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 352.5,
             "lucro_operacional_mi": 667.2,
             "pesquisa_desenv_mi": 55.0
           },
           {
             "periodo": "2023-12-31",
-            "receita_total_mi": 5268.5,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 909.6,
-            "ebitda_mi": 598.2,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 164.0,
             "lucro_operacional_mi": 262.1,
             "pesquisa_desenv_mi": 90.3
           },
           {
             "periodo": "2022-12-31",
-            "receita_total_mi": 4540.4,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 912.2,
-            "ebitda_mi": 228.4,
+            "ebitda_mi": null,
             "lucro_liquido_mi": -185.4,
             "lucro_operacional_mi": 220.4,
             "pesquisa_desenv_mi": 110.0
@@ -864,45 +864,45 @@
         "trimestral": [
           {
             "periodo": "2026-09-30",
-            "receita_total_mi": 2347.2,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 449.6,
-            "ebitda_mi": 373.8,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 71.1,
             "lucro_operacional_mi": 246.5,
             "pesquisa_desenv_mi": 21.2
           },
           {
             "periodo": "2026-06-30",
-            "receita_total_mi": 2235.3,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 444.8,
-            "ebitda_mi": 403.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 212.6,
             "lucro_operacional_mi": 288.4,
             "pesquisa_desenv_mi": 39.1
           },
           {
             "periodo": "2026-03-31",
-            "receita_total_mi": 1446.7,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 260.2,
-            "ebitda_mi": 181.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 33.4,
             "lucro_operacional_mi": 81.5,
             "pesquisa_desenv_mi": 15.5
           },
           {
             "periodo": "2025-12-31",
-            "receita_total_mi": 2651.8,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 442.2,
-            "ebitda_mi": 17.9,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 83.3,
             "lucro_operacional_mi": 212.4,
             "pesquisa_desenv_mi": 31.1
           },
           {
             "periodo": "2025-06-30",
-            "receita_total_mi": 1819.2,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 352.9,
-            "ebitda_mi": 240.4,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 78.6,
             "lucro_operacional_mi": 180.6,
             "pesquisa_desenv_mi": 12.1
@@ -923,20 +923,20 @@
         "resumo_negocio": "Vale S.A., together with its subsidiaries, produces iron ore and nickel in Brazil, Asia, the Middle East, North Africa, Europe, the Americas, and Oceania. The company operates in two segments, Iron Ore Solutions and Vale Base Metals. It extracts, produces, and distributes iron ore, iron ore pellets, briquettes, nickel, copper, other ferrous products, and by-products, including gold, silver, cobalt, platinum-group metals, and other base metals, as well as low-carbon critical minerals. The company also operates logistics systems and distribution centers, such as mining complexes, railways, and maritime terminals, ports, and ships; generates energy from hydroelectric, solar, and wind sources; and engages in greenfield mineral exploration. In addition, it is involved in research; and trading activities. The company was formerly known as Companhia Vale do Rio Doce and changed its name to Vale S.A. in May 2009. Vale S.A. was founded in 1942 and is headquartered in Rio De Janeiro, Brazil."
       },
       "meta": {
-        "data_coleta": "2026-12-06 18:57:06",
+        "data_coleta": "2026-12-08 00:07:21",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 58.4,
-        "pe_ratio_trailing": 70.36145,
-        "pe_ratio_forward": 6.2130733,
-        "pb_ratio": 1.2761401,
-        "ps_ratio": 1.1515387,
-        "ev_ebitda": 4.816,
-        "ev_receita": 1.563,
+        "preco_atual": 58.31,
+        "pe_ratio_trailing": 70.25301,
+        "pe_ratio_forward": 6.2034984,
+        "pb_ratio": 1.2741735,
+        "ps_ratio": 1.1497641,
+        "ev_ebitda": 4.81,
+        "ev_receita": 1.561,
         "eps_ttm": 0.83,
         "eps_forward": 9.399535,
-        "dividend_yield_ttm_pct": 7.48,
+        "dividend_yield_ttm_pct": 7.49,
         "dividendo_por_acao": 4.37,
         "payout_ratio_pct": 508.19,
         "peg_ratio": 3.43
@@ -969,13 +969,13 @@
         "operating_cash_flow_bi": 49.852
       },
       "mercado": {
-        "market_cap_bi": 248.537,
-        "enterprise_value_bi": 337.353,
+        "market_cap_bi": 248.154,
+        "enterprise_value_bi": 336.97,
         "acoes_em_circulacao_bi": 4.256,
         "float_acoes_bi": 3.964,
         "beta": 0.739,
         "52w_max": 91.62,
-        "52w_min": 0.0,
+        "52w_min": 54.61,
         "media_50d": 63.3862,
         "media_200d": 75.19735,
         "volume_medio_30d": 26346619,
@@ -987,36 +987,36 @@
         "anual": [
           {
             "periodo": "2025-12-31",
-            "receita_total_mi": 38403.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 13456.0,
-            "ebitda_mi": 9799.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 2352.0,
             "lucro_operacional_mi": 11343.0,
             "pesquisa_desenv_mi": 693.0
           },
           {
             "periodo": "2024-12-31",
-            "receita_total_mi": 38056.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 13791.0,
-            "ebitda_mi": 11090.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 6166.0,
             "lucro_operacional_mi": 11101.0,
             "pesquisa_desenv_mi": 790.0
           },
           {
             "periodo": "2023-12-31",
-            "receita_total_mi": 41784.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 17695.0,
-            "ebitda_mi": 15590.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 7983.0,
             "lucro_operacional_mi": 15859.0,
             "pesquisa_desenv_mi": 723.0
           },
           {
             "periodo": "2022-12-31",
-            "receita_total_mi": 43839.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 19811.0,
-            "ebitda_mi": 23897.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 18788.0,
             "lucro_operacional_mi": 17795.0,
             "pesquisa_desenv_mi": 660.0
@@ -1034,45 +1034,36 @@
         "trimestral": [
           {
             "periodo": "2026-09-30",
-            "receita_total_mi": 10599.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 2659.0,
-            "ebitda_mi": 2783.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 1255.0,
             "lucro_operacional_mi": 2046.0,
             "pesquisa_desenv_mi": 189.0
           },
           {
-            "periodo": "2026-06-30",
-            "receita_total_mi": 10498.0,
-            "lucro_bruto_mi": 3204.0,
-            "ebitda_mi": 3033.0,
-            "lucro_liquido_mi": 1375.0,
-            "lucro_operacional_mi": 2367.0,
-            "pesquisa_desenv_mi": 185.0
-          },
-          {
             "periodo": "2026-03-31",
-            "receita_total_mi": 9258.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 3085.0,
-            "ebitda_mi": 3887.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 1893.0,
-            "lucro_operacional_mi": 2606.0,
+            "lucro_operacional_mi": 2594.0,
             "pesquisa_desenv_mi": 131.0
           },
           {
             "periodo": "2025-12-31",
-            "receita_total_mi": 11060.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 4281.0,
-            "ebitda_mi": -97.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": -3844.0,
             "lucro_operacional_mi": 3497.0,
             "pesquisa_desenv_mi": 260.0
           },
           {
             "periodo": "2025-09-30",
-            "receita_total_mi": 10420.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 3788.0,
-            "ebitda_mi": 3683.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 2685.0,
             "lucro_operacional_mi": 3367.0,
             "pesquisa_desenv_mi": 151.0
@@ -1080,11 +1071,11 @@
           {
             "periodo": "2025-06-30",
             "receita_total_mi": null,
-            "lucro_bruto_mi": null,
+            "lucro_bruto_mi": 2719.0,
             "ebitda_mi": null,
-            "lucro_liquido_mi": null,
-            "lucro_operacional_mi": null,
-            "pesquisa_desenv_mi": null
+            "lucro_liquido_mi": 2117.0,
+            "lucro_operacional_mi": 2174.0,
+            "pesquisa_desenv_mi": 159.0
           },
           {
             "periodo": "2025-03-31",
@@ -1111,20 +1102,20 @@
         "resumo_negocio": "Klabin S.A., together with its subsidiaries, produces and exports packaging paper and sustainable paper packaging solutions in Brazil and internationally. The company operates through Forestry, Pulp, Paper, and Packaging segments. It engages in the planting and growing of pine and eucalyptus trees, and in the forest management business. The company is also involved in the sale of commercial timber. In addition, it produces and sells hardwood (eucalyptus), softwood (pine), and fluff pulp, as well as paperboard, Kraftliner paper, recycled paper, corrugated cardboard boxes, corrugated cardboard, and industrial sacks. Klabin S.A. was founded in 1899, and is headquartered in São Paulo, Brazil."
       },
       "meta": {
-        "data_coleta": "2026-12-06 18:57:06",
+        "data_coleta": "2026-12-08 00:07:22",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 15.62,
-        "pe_ratio_trailing": 23.630861,
-        "pe_ratio_forward": 12.7090025,
-        "pb_ratio": 1.9334074,
-        "ps_ratio": 5.3292117,
-        "ev_ebitda": 8.235,
-        "ev_receita": 2.558,
+        "preco_atual": 15.36,
+        "pe_ratio_trailing": 23.237518,
+        "pe_ratio_forward": 12.198221,
+        "pb_ratio": 1.9012252,
+        "ps_ratio": 5.240505,
+        "ev_ebitda": 8.186,
+        "ev_receita": 2.542,
         "eps_ttm": 0.661,
-        "eps_forward": 1.22905,
-        "dividend_yield_ttm_pct": 7.43,
+        "eps_forward": 1.2592,
+        "dividend_yield_ttm_pct": 7.55,
         "dividendo_por_acao": 1.16,
         "payout_ratio_pct": null,
         "peg_ratio": null
@@ -1157,13 +1148,13 @@
         "operating_cash_flow_bi": 5.019
       },
       "mercado": {
-        "market_cap_bi": 110.997,
-        "enterprise_value_bi": 53.273,
+        "market_cap_bi": 109.149,
+        "enterprise_value_bi": 52.955,
         "acoes_em_circulacao_bi": 1.215,
         "float_acoes_bi": 1.223,
         "beta": 0.043,
         "52w_max": 21.25,
-        "52w_min": 0.0,
+        "52w_min": 15.29,
         "media_50d": 17.6808,
         "media_200d": 18.06295,
         "volume_medio_30d": 6708139,
@@ -1175,36 +1166,36 @@
         "anual": [
           {
             "periodo": "2025-12-31",
-            "receita_total_mi": 20697.51,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 7324.91,
-            "ebitda_mi": 10533.51,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 1403.13,
             "lucro_operacional_mi": 4264.39,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2024-12-31",
-            "receita_total_mi": 19645.26,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 7371.52,
-            "ebitda_mi": 9324.04,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 1831.01,
             "lucro_operacional_mi": 4608.19,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2023-12-31",
-            "receita_total_mi": 18023.75,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 6849.45,
-            "ebitda_mi": 9225.03,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 2694.54,
             "lucro_operacional_mi": 4322.39,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2022-12-31",
-            "receita_total_mi": 20032.7,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 9514.85,
-            "ebitda_mi": 10925.37,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 4461.25,
             "lucro_operacional_mi": 6662.21,
             "pesquisa_desenv_mi": null
@@ -1222,45 +1213,45 @@
         "trimestral": [
           {
             "periodo": "2026-06-30",
-            "receita_total_mi": 5150.71,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 1747.27,
-            "ebitda_mi": 2534.03,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 386.58,
             "lucro_operacional_mi": 946.03,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2026-03-31",
-            "receita_total_mi": 4945.96,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 504.03,
-            "ebitda_mi": 1162.76,
+            "ebitda_mi": null,
             "lucro_liquido_mi": -530.06,
             "lucro_operacional_mi": -244.98,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2025-12-31",
-            "receita_total_mi": 5165.3,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 1482.26,
-            "ebitda_mi": 2232.54,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 81.25,
             "lucro_operacional_mi": 799.14,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2025-06-30",
-            "receita_total_mi": 5247.2,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 2149.46,
-            "ebitda_mi": 2677.73,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 572.07,
             "lucro_operacional_mi": 1343.3,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2025-03-31",
-            "receita_total_mi": 4858.53,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 1634.54,
-            "ebitda_mi": 2864.66,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 401.24,
             "lucro_operacional_mi": 954.42,
             "pesquisa_desenv_mi": null
@@ -1281,20 +1272,20 @@
         "resumo_negocio": "Petróleo Brasileiro S.A. - Petrobras explores, produces, and sells oil and gas in Brazil, China, the United States, the Americas, Asia, Europe, Singapore, and internationally. It operates through three segments: Exploration and Production; Refining, Transportation & Marketing; and Gas & Low Carbon Energies. The Exploration and Production segment explores, develops, and produces crude oil, natural gas liquids, and natural gas primarily for supplies to the domestic refineries. Its Refining, Transportation and Marketing segment engages in the refining, logistics, transport, acquisition, and export of crude oil; trading of oil products; and production of fertilizers, as well as holding interests in petrochemical companies. The Gas and Low Carbon Energies segment is involved in the logistic and trading of natural gas and electricity; transportation and trading of liquefied natural gas; generation of electricity through thermoelectric power plants; renewable energy business; low carbon business; and natural gas processing business, as well as production of biodiesel and its co-products. It also engages in prospecting, drilling, refining, processing, trading, and transporting crude oil from producing onshore and offshore oil fields, and shale or other rocks, as well as oil products, natural gas, and other liquid hydrocarbons. In addition, the company engages in research, development, production, transportation, distribution, and trading of energy. Petróleo Brasileiro S.A. - Petrobras was incorporated in 1953 and is headquartered in Rio De Janeiro, Brazil."
       },
       "meta": {
-        "data_coleta": "2026-12-06 18:57:07",
+        "data_coleta": "2026-12-08 00:07:22",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 41.78,
-        "pe_ratio_trailing": 3.7947319,
-        "pe_ratio_forward": 2.687335,
-        "pb_ratio": 1.0669594,
-        "ps_ratio": 0.96765846,
+        "preco_atual": 42.18,
+        "pe_ratio_trailing": 3.7593582,
+        "pe_ratio_forward": 2.915601,
+        "pb_ratio": 1.0771745,
+        "ps_ratio": 0.97692275,
         "ev_ebitda": 3.113,
         "ev_receita": 1.423,
-        "eps_ttm": 11.01,
-        "eps_forward": 15.547,
-        "dividend_yield_ttm_pct": 8.76,
+        "eps_ttm": 11.22,
+        "eps_forward": 14.467,
+        "dividend_yield_ttm_pct": 8.68,
         "dividendo_por_acao": 3.66,
         "payout_ratio_pct": 33.39,
         "peg_ratio": 2.74
@@ -1327,13 +1318,13 @@
         "operating_cash_flow_bi": 222.489
       },
       "mercado": {
-        "market_cap_bi": 570.86,
+        "market_cap_bi": 576.326,
         "enterprise_value_bi": 839.293,
         "acoes_em_circulacao_bi": 5.447,
         "float_acoes_bi": 7.884,
         "beta": -0.188,
         "52w_max": 59.79,
-        "52w_min": 0.0,
+        "52w_min": 29.53,
         "media_50d": 49.2938,
         "media_200d": 45.4458,
         "volume_medio_30d": 50156606,
@@ -1345,36 +1336,36 @@
         "anual": [
           {
             "periodo": "2025-12-31",
-            "receita_total_mi": 89195.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 42459.0,
-            "ebitda_mi": 46038.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 19634.0,
             "lucro_operacional_mi": 27758.0,
             "pesquisa_desenv_mi": 864.0
           },
           {
             "periodo": "2024-12-31",
-            "receita_total_mi": 91416.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 45972.0,
-            "ebitda_mi": 27462.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 7528.0,
             "lucro_operacional_mi": 25691.0,
             "pesquisa_desenv_mi": 789.0
           },
           {
             "periodo": "2023-12-31",
-            "receita_total_mi": 102409.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 53974.0,
-            "ebitda_mi": 52292.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 24884.0,
             "lucro_operacional_mi": 39473.0,
             "pesquisa_desenv_mi": 726.0
           },
           {
             "periodo": "2022-12-31",
-            "receita_total_mi": 124474.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 64988.0,
-            "ebitda_mi": 69933.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 36623.0,
             "lucro_operacional_mi": 53265.0,
             "pesquisa_desenv_mi": 792.0
@@ -1392,45 +1383,45 @@
         "trimestral": [
           {
             "periodo": "2026-09-30",
-            "receita_total_mi": 32962.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 17691.0,
-            "ebitda_mi": 12282.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 7740.0,
             "lucro_operacional_mi": 12925.0,
             "pesquisa_desenv_mi": 306.0
           },
           {
             "periodo": "2026-06-30",
-            "receita_total_mi": 33607.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 19493.0,
-            "ebitda_mi": 19276.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 10428.0,
             "lucro_operacional_mi": 14553.0,
             "pesquisa_desenv_mi": 296.0
           },
           {
             "periodo": "2026-03-31",
-            "receita_total_mi": 23483.2,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 11316.12,
-            "ebitda_mi": 13360.74,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 6201.44,
             "lucro_operacional_mi": 6808.05,
             "pesquisa_desenv_mi": 249.86
           },
           {
             "periodo": "2025-12-31",
-            "receita_total_mi": 23608.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 10842.0,
-            "ebitda_mi": 8117.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 2899.0,
             "lucro_operacional_mi": 7283.0,
             "pesquisa_desenv_mi": 236.0
           },
           {
             "periodo": "2025-09-30",
-            "receita_total_mi": 23477.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 11217.0,
-            "ebitda_mi": 13470.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 6027.0,
             "lucro_operacional_mi": 7732.0,
             "pesquisa_desenv_mi": 233.0
@@ -1469,20 +1460,20 @@
         "resumo_negocio": "Companhia de Saneamento do Paraná - SANEPAR provides sanitation services in Brazil. The company engages in water distribution; collection and treatment of sewage and solid waste; study, project, and construction work of new facilities; expansion of water distribution networks; and collection and treatment of sewage networks. It also provides consultancy and technical assistance services in its areas of activity. Companhia de Saneamento do Paraná - SANEPAR was founded in 1963 and is headquartered in Curitiba, Brazil."
       },
       "meta": {
-        "data_coleta": "2026-12-06 18:57:08",
+        "data_coleta": "2026-12-08 00:07:23",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 35.36,
-        "pe_ratio_trailing": 43.708282,
-        "pe_ratio_forward": 6.819672,
-        "pb_ratio": 0.8614305,
-        "ps_ratio": 1.3917658,
-        "ev_ebitda": 4.488,
-        "ev_receita": 1.707,
+        "preco_atual": 34.45,
+        "pe_ratio_trailing": 42.583435,
+        "pe_ratio_forward": 6.644166,
+        "pb_ratio": 0.83926135,
+        "ps_ratio": 1.3559483,
+        "ev_ebitda": 4.394,
+        "ev_receita": 1.671,
         "eps_ttm": 0.809,
         "eps_forward": 5.185,
-        "dividend_yield_ttm_pct": 3.11,
+        "dividend_yield_ttm_pct": 3.19,
         "dividendo_por_acao": 1.1,
         "payout_ratio_pct": null,
         "peg_ratio": null
@@ -1515,13 +1506,13 @@
         "operating_cash_flow_bi": 2.942
       },
       "mercado": {
-        "market_cap_bi": 10.687,
-        "enterprise_value_bi": 13.109,
+        "market_cap_bi": 10.412,
+        "enterprise_value_bi": 12.834,
         "acoes_em_circulacao_bi": 0.302,
         "float_acoes_bi": 0.242,
         "beta": 0.142,
         "52w_max": 48.72,
-        "52w_min": 0.0,
+        "52w_min": 29.29,
         "media_50d": 35.5406,
         "media_200d": 37.92705,
         "volume_medio_30d": 2075944,
@@ -1533,36 +1524,36 @@
         "anual": [
           {
             "periodo": "2025-12-31",
-            "receita_total_mi": 7205.73,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 4054.94,
-            "ebitda_mi": 3527.21,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 2079.57,
             "lucro_operacional_mi": 156.82,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2024-12-31",
-            "receita_total_mi": 6848.22,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 3957.83,
-            "ebitda_mi": 3151.45,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 1545.35,
             "lucro_operacional_mi": 2393.56,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2023-12-31",
-            "receita_total_mi": 6292.74,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 3777.84,
-            "ebitda_mi": 2936.7,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 1503.36,
             "lucro_operacional_mi": 2381.49,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2022-12-31",
-            "receita_total_mi": 5673.65,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 3290.29,
-            "ebitda_mi": 2375.15,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 1151.54,
             "lucro_operacional_mi": 1810.09,
             "pesquisa_desenv_mi": null
@@ -1571,45 +1562,45 @@
         "trimestral": [
           {
             "periodo": "2026-09-30",
-            "receita_total_mi": 1940.44,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 1075.12,
-            "ebitda_mi": 832.77,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 302.53,
             "lucro_operacional_mi": 553.7,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2026-06-30",
-            "receita_total_mi": 1901.16,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 1071.49,
-            "ebitda_mi": 41.18,
+            "ebitda_mi": null,
             "lucro_liquido_mi": -505.16,
             "lucro_operacional_mi": 329.57,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2026-03-31",
-            "receita_total_mi": 1946.35,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 1156.89,
-            "ebitda_mi": 924.44,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 352.68,
             "lucro_operacional_mi": 690.29,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2025-12-31",
-            "receita_total_mi": 1890.95,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 1091.16,
-            "ebitda_mi": 829.08,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 361.33,
             "lucro_operacional_mi": -1594.01,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2025-09-30",
-            "receita_total_mi": 1804.17,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 1018.02,
-            "ebitda_mi": 773.65,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 246.4,
             "lucro_operacional_mi": 413.07,
             "pesquisa_desenv_mi": null
@@ -1639,20 +1630,20 @@
         "resumo_negocio": "Companhia Energética de Minas Gerais - CEMIG, through its subsidiaries, engages in the generation, transmission, distribution, and sale of energy in Brazil. As of December 31, 2025, the company operated 32 hydro plants with a total capacity of 4,434 M, 2 wind farms with a total capacity of 71 MW, and 12 photovoltaic power stations with a total capacity of 169 MW; 365,577 miles of distribution lines; and 4,865 miles of transmission lines. It is also involved in the acquisition, transportation, and distribution of gas and its sub products and derivatives; sale and trading of energy; construction, implementation, operation and maintenance of electricity transmission; marketing and intermediation of energy-related business; installation, operation, maintenance and rental of solar plants; and distributed generation, account services, cogeneration, energy efficiency, and supply and storage management activities. The company was incorporated in 1952 and is headquartered in Belo Horizonte, Brazil."
       },
       "meta": {
-        "data_coleta": "2026-12-06 18:57:08",
+        "data_coleta": "2026-12-08 00:07:23",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 11.18,
-        "pe_ratio_trailing": 6.9012346,
-        "pe_ratio_forward": 10.288786,
-        "pb_ratio": 1.0411623,
-        "ps_ratio": 0.72222555,
+        "preco_atual": 11.29,
+        "pe_ratio_trailing": 6.9691358,
+        "pe_ratio_forward": 10.390017,
+        "pb_ratio": 1.0514063,
+        "ps_ratio": 0.7293315,
         "ev_ebitda": 5.792,
         "ev_receita": 1.174,
         "eps_ttm": 1.62,
         "eps_forward": 1.08662,
-        "dividend_yield_ttm_pct": 10.2,
+        "dividend_yield_ttm_pct": 10.1,
         "dividendo_por_acao": 1.14,
         "payout_ratio_pct": 79.06,
         "peg_ratio": 3.67
@@ -1685,13 +1676,13 @@
         "operating_cash_flow_bi": 3.86
       },
       "mercado": {
-        "market_cap_bi": 31.982,
+        "market_cap_bi": 32.297,
         "enterprise_value_bi": 51.99,
         "acoes_em_circulacao_bi": 1.904,
         "float_acoes_bi": 2.373,
         "beta": 0.086,
         "52w_max": 13.87,
-        "52w_min": 0.0,
+        "52w_min": 9.86,
         "media_50d": 11.0998,
         "media_200d": 11.3914,
         "volume_medio_30d": 17356780,
@@ -1703,36 +1694,36 @@
         "anual": [
           {
             "periodo": "2025-12-31",
-            "receita_total_mi": 42751.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 7237.0,
-            "ebitda_mi": 8706.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 4897.0,
             "lucro_operacional_mi": 6328.0,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2024-12-31",
-            "receita_total_mi": 39820.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 7830.0,
-            "ebitda_mi": 11723.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 7117.0,
             "lucro_operacional_mi": 7943.0,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2023-12-31",
-            "receita_total_mi": 36850.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 8384.0,
-            "ebitda_mi": 9138.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 5764.0,
             "lucro_operacional_mi": 6213.0,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2022-12-31",
-            "receita_total_mi": 31805.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 4154.0,
-            "ebitda_mi": 6230.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 4092.0,
             "lucro_operacional_mi": 3516.0,
             "pesquisa_desenv_mi": null
@@ -1750,45 +1741,45 @@
         "trimestral": [
           {
             "periodo": "2026-06-30",
-            "receita_total_mi": 11008.26,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 1804.26,
-            "ebitda_mi": 2119.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 945.0,
             "lucro_operacional_mi": 1899.24,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2026-03-31",
-            "receita_total_mi": 10341.91,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 1591.91,
-            "ebitda_mi": 1645.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 979.0,
             "lucro_operacional_mi": 1309.54,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2025-12-31",
-            "receita_total_mi": 11592.79,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 1737.63,
-            "ebitda_mi": 2655.99,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 1874.38,
             "lucro_operacional_mi": 2387.94,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2025-09-30",
-            "receita_total_mi": 10527.68,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 1508.57,
-            "ebitda_mi": 2379.53,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 796.74,
             "lucro_operacional_mi": 1023.88,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2025-06-30",
-            "receita_total_mi": 10667.44,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 2081.44,
-            "ebitda_mi": 2361.24,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 1188.0,
             "lucro_operacional_mi": 2019.3,
             "pesquisa_desenv_mi": null
@@ -1818,20 +1809,20 @@
         "resumo_negocio": "Transmissora Aliança de Energia Elétrica S.A., together with its subsidiaries, engages in the construction, operation, and maintenance of electric power transmission lines in Brazil. It operates approximately a total length of 15,319 kilometers (km) of transmission lines, which include 14,677 km of transmission lines in operation and 642 km of lines under construction; 113 substations with voltage between 230 and 525KV; and one system operation center located in Rio de Janeiro. The company was founded in 2000 is headquartered in Rio De Janeiro, Brazil."
       },
       "meta": {
-        "data_coleta": "2026-12-06 18:57:09",
+        "data_coleta": "2026-12-08 00:07:24",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 39.15,
-        "pe_ratio_trailing": 35.91743,
-        "pe_ratio_forward": 9.518623,
-        "pb_ratio": 1.6397907,
-        "ps_ratio": 10.045239,
-        "ev_ebitda": 10.39,
-        "ev_receita": 6.639,
+        "preco_atual": 38.89,
+        "pe_ratio_trailing": 35.678898,
+        "pe_ratio_forward": 9.455408,
+        "pb_ratio": 1.6289005,
+        "ps_ratio": 9.978526,
+        "ev_ebitda": 10.355,
+        "ev_receita": 6.617,
         "eps_ttm": 1.09,
         "eps_forward": 4.11299,
-        "dividend_yield_ttm_pct": 7.97,
+        "dividend_yield_ttm_pct": 8.02,
         "dividendo_por_acao": 3.12,
         "payout_ratio_pct": null,
         "peg_ratio": null
@@ -1864,13 +1855,13 @@
         "operating_cash_flow_bi": 1.829
       },
       "mercado": {
-        "market_cap_bi": 40.462,
-        "enterprise_value_bi": 26.742,
+        "market_cap_bi": 40.193,
+        "enterprise_value_bi": 26.652,
         "acoes_em_circulacao_bi": 0.344,
         "float_acoes_bi": 0.344,
         "beta": -0.014,
         "52w_max": 46.91,
-        "52w_min": 0.0,
+        "52w_min": 36.8,
         "media_50d": 41.8404,
         "media_200d": 41.20425,
         "volume_medio_30d": 2471144,
@@ -1882,36 +1873,36 @@
         "anual": [
           {
             "periodo": "2025-12-31",
-            "receita_total_mi": 4624.11,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 2546.29,
-            "ebitda_mi": 2677.69,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 1579.86,
             "lucro_operacional_mi": 2279.09,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2024-12-31",
-            "receita_total_mi": 3718.14,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 2472.31,
-            "ebitda_mi": 2665.4,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 1693.91,
             "lucro_operacional_mi": 2199.23,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2023-12-31",
-            "receita_total_mi": 3360.9,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 2120.18,
-            "ebitda_mi": 2228.76,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 1367.72,
             "lucro_operacional_mi": 1906.35,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2022-12-31",
-            "receita_total_mi": 2616.52,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 2118.07,
-            "ebitda_mi": 2352.21,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 1449.21,
             "lucro_operacional_mi": 1876.4,
             "pesquisa_desenv_mi": null
@@ -1929,45 +1920,45 @@
         "trimestral": [
           {
             "periodo": "2026-09-30",
-            "receita_total_mi": 724.09,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 630.88,
-            "ebitda_mi": 727.75,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 360.73,
             "lucro_operacional_mi": 562.3,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2026-06-30",
-            "receita_total_mi": 1067.65,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 878.97,
-            "ebitda_mi": 890.77,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 567.14,
             "lucro_operacional_mi": 804.4,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2026-03-31",
-            "receita_total_mi": 1037.35,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 674.7,
-            "ebitda_mi": 666.7,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 353.65,
             "lucro_operacional_mi": 606.25,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2025-12-31",
-            "receita_total_mi": 1198.84,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 631.91,
-            "ebitda_mi": 685.5,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 364.08,
             "lucro_operacional_mi": 554.7,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2025-09-30",
-            "receita_total_mi": 1180.56,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 539.18,
-            "ebitda_mi": 577.6,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 340.61,
             "lucro_operacional_mi": 473.31,
             "pesquisa_desenv_mi": null
@@ -1997,19 +1988,19 @@
         "resumo_negocio": "Amazon.com, Inc. engages in the retail sale of consumer products, advertising, and subscriptions service through online and physical stores in North America and internationally. The company operates through three segments: North America, International, and Amazon Web Services (AWS). It also manufactures and sells electronic devices, including Kindle, fire tablets, fire TVs, echo, ring, blink, and eero; and develops and produces media content. In addition, the company offers programs that enable sellers to sell their products in its stores; and programs that allow authors, independent publishers, musicians, filmmakers, Twitch streamers, skill and app developers, and others to publish and sell content. Further, it provides compute, storage, Artificial intelligence, database, analytics, machine learning, and other services, as well as advertising services through programs, such as sponsored ads, display, and video advertising. Additionally, the company offers Amazon Prime, a membership program. The company's products offered through its stores include merchandise and content purchased for resale and products offered by third-party sellers. It serves consumers, sellers, developers, enterprises, content creators, advertisers, and employees. The company was incorporated in 1994 and is headquartered in Seattle, Washington."
       },
       "meta": {
-        "data_coleta": "2026-12-06 18:57:09",
+        "data_coleta": "2026-12-08 00:07:25",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 254.52,
-        "pe_ratio_trailing": 20.575586,
-        "pe_ratio_forward": 23.294724,
-        "pb_ratio": 4.4843807,
-        "ps_ratio": 3.4511788,
-        "ev_ebitda": 16.018,
-        "ev_receita": 3.69,
+        "preco_atual": 255.26,
+        "pe_ratio_trailing": 20.635408,
+        "pe_ratio_forward": 23.351187,
+        "pb_ratio": 4.497419,
+        "ps_ratio": 3.4612129,
+        "ev_ebitda": 16.061,
+        "ev_receita": 3.7,
         "eps_ttm": 12.37,
-        "eps_forward": 10.92608,
+        "eps_forward": 10.93135,
         "dividend_yield_ttm_pct": 0.0,
         "dividendo_por_acao": null,
         "payout_ratio_pct": 0.0,
@@ -2043,8 +2034,8 @@
         "operating_cash_flow_bi": 168.3
       },
       "mercado": {
-        "market_cap_bi": 2752.16,
-        "enterprise_value_bi": 2942.775,
+        "market_cap_bi": 2760.162,
+        "enterprise_value_bi": 2950.777,
         "acoes_em_circulacao_bi": 10.813,
         "float_acoes_bi": 9.838,
         "beta": 1.46,
@@ -2061,36 +2052,36 @@
         "anual": [
           {
             "periodo": "2025-12-31",
-            "receita_total_mi": 716924.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 360510.0,
-            "ebitda_mi": 165341.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 77670.0,
             "lucro_operacional_mi": 79975.0,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2024-12-31",
-            "receita_total_mi": 637959.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 311671.0,
-            "ebitda_mi": 123815.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 59248.0,
             "lucro_operacional_mi": 68593.0,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2023-12-31",
-            "receita_total_mi": 574785.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 270046.0,
-            "ebitda_mi": 89402.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 30425.0,
             "lucro_operacional_mi": 36852.0,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2022-12-31",
-            "receita_total_mi": 513983.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 225152.0,
-            "ebitda_mi": 38352.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": -2722.0,
             "lucro_operacional_mi": 12248.0,
             "pesquisa_desenv_mi": null
@@ -2099,54 +2090,45 @@
         "trimestral": [
           {
             "periodo": "2026-09-30",
-            "receita_total_mi": 201944.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 107371.0,
-            "ebitda_mi": 49509.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 20685.0,
             "lucro_operacional_mi": 28076.0,
             "pesquisa_desenv_mi": null
           },
           {
-            "periodo": "2026-06-30",
-            "receita_total_mi": null,
-            "lucro_bruto_mi": null,
-            "ebitda_mi": null,
-            "lucro_liquido_mi": null,
-            "lucro_operacional_mi": null,
-            "pesquisa_desenv_mi": null
-          },
-          {
             "periodo": "2026-03-31",
-            "receita_total_mi": 181519.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 94056.0,
-            "ebitda_mi": 59579.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 30255.0,
             "lucro_operacional_mi": 23852.0,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2025-12-31",
-            "receita_total_mi": 213386.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 103427.0,
-            "ebitda_mi": 46755.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 21192.0,
             "lucro_operacional_mi": 24977.0,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2025-09-30",
-            "receita_total_mi": 180169.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 91499.0,
-            "ebitda_mi": 45504.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 21187.0,
             "lucro_operacional_mi": 17422.0,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2025-06-30",
-            "receita_total_mi": 167702.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 86893.0,
-            "ebitda_mi": 36600.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 18164.0,
             "lucro_operacional_mi": 19171.0,
             "pesquisa_desenv_mi": null
@@ -2167,20 +2149,20 @@
         "resumo_negocio": "McDonald's Corporation owns, operates, and franchises restaurants under the McDonald's brand in the United States and internationally. It offers food and beverages, including hamburgers and cheeseburgers, various chicken sandwiches, fries, shakes, frozen desserts, sundaes, soft serve cones, cookies, pies, soft drinks, coffee, and other beverages; and full or limited breakfast, as well as sells various other products during limited-time promotions. The company owns and operates franchised restaurants under various structures, including conventional franchise, developmental license, or affiliate. McDonald's Corporation was founded in 1940 and is based in Chicago, Illinois."
       },
       "meta": {
-        "data_coleta": "2026-12-06 18:57:10",
+        "data_coleta": "2026-12-08 00:07:25",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 284.64,
-        "pe_ratio_trailing": 22.518988,
-        "pe_ratio_forward": 20.866951,
-        "pb_ratio": -585.679,
-        "ps_ratio": 7.2311053,
-        "ev_ebitda": 16.865,
-        "ev_receita": 9.151,
+        "preco_atual": 284.07,
+        "pe_ratio_trailing": 22.473892,
+        "pe_ratio_forward": 20.82269,
+        "pb_ratio": -584.50616,
+        "ps_ratio": 7.216625,
+        "ev_ebitda": 16.839,
+        "ev_receita": 9.137,
         "eps_ttm": 12.64,
-        "eps_forward": 13.64071,
-        "dividend_yield_ttm_pct": 2.71,
+        "eps_forward": 13.64233,
+        "dividend_yield_ttm_pct": 2.72,
         "dividendo_por_acao": 7.72,
         "payout_ratio_pct": 58.86,
         "peg_ratio": 4.09
@@ -2213,8 +2195,8 @@
         "operating_cash_flow_bi": 10.951
       },
       "mercado": {
-        "market_cap_bi": 200.895,
-        "enterprise_value_bi": 254.245,
+        "market_cap_bi": 200.492,
+        "enterprise_value_bi": 253.842,
         "acoes_em_circulacao_bi": 0.706,
         "float_acoes_bi": 0.705,
         "beta": 0.399,
@@ -2231,36 +2213,36 @@
         "anual": [
           {
             "periodo": "2025-12-31",
-            "receita_total_mi": 26885.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 15434.0,
-            "ebitda_mi": 14678.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 8563.0,
             "lucro_operacional_mi": 12394.0,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2024-12-31",
-            "receita_total_mi": 25920.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 14710.0,
-            "ebitda_mi": 13948.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 8223.0,
             "lucro_operacional_mi": 11851.0,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2023-12-31",
-            "receita_total_mi": 25495.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 14564.0,
-            "ebitda_mi": 13861.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 8469.0,
             "lucro_operacional_mi": 11747.0,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2022-12-31",
-            "receita_total_mi": 23182.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 13207.0,
-            "ebitda_mi": 10903.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 6177.0,
             "lucro_operacional_mi": 10345.0,
             "pesquisa_desenv_mi": null
@@ -2269,45 +2251,45 @@
         "trimestral": [
           {
             "periodo": "2026-09-30",
-            "receita_total_mi": 7156.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 4214.0,
-            "ebitda_mi": 4163.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 2486.0,
             "lucro_operacional_mi": 3455.0,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2026-06-30",
-            "receita_total_mi": 7100.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 4119.0,
-            "ebitda_mi": 3910.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 2362.0,
             "lucro_operacional_mi": 3302.0,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2026-03-31",
-            "receita_total_mi": 6517.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 3643.0,
-            "ebitda_mi": 3508.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 1983.0,
             "lucro_operacional_mi": 2884.0,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2025-12-31",
-            "receita_total_mi": 7008.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 4030.0,
-            "ebitda_mi": 3743.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 2164.0,
             "lucro_operacional_mi": 3157.0,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2025-09-30",
-            "receita_total_mi": 7077.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 4104.0,
-            "ebitda_mi": 3914.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 2278.0,
             "lucro_operacional_mi": 3319.0,
             "pesquisa_desenv_mi": null
@@ -2328,20 +2310,20 @@
         "resumo_negocio": "The Coca-Cola Company, a beverage company, manufactures and sells various nonalcoholic beverages in the United States and internationally. The company provides Trademark Coca-Cola, sparkling soft drinks and flavors; water, sports, coffee, and tea; juice, value-added dairy, and plant-based beverages; and emerging beverages. It also offers beverage concentrates and syrups, as well as fountain syrups to fountain retailers comprising restaurants and convenience stores. The company sells its products under the Coca-Cola, Diet Coke/Coca-Cola Light, Coca-Cola Zero Sugar, caffeine free Diet Coke, Cherry Coke, Fanta, Sprite, Simply, Fanta Orange, Fanta Zero Orange, Fanta Zero Sugar, Fanta Apple, Sprite Zero Sugar, Simply Orange, Simply Apple, Simply Grapefruit, Fresca, Schweppes, Thums Up, Aquarius, Ayataka, BODYARMOR, Ciel, Costa, Crystal, Dasani, Fuze Tea, Georgia, glacéau smartwater, glacéau vitaminwater, Gold Peak, I LOHAS, Powerade, Topo Chico, Core Power, Del Valle, fairlife, innocent, Maaza, Minute Maid, Minute Maid Pulpy, Santa Clara, and dogadan brands. It operates through a network of independent bottling partners, distributors, wholesalers, and retailers, as well as through bottling and distribution operators. The Coca-Cola Company was founded in 1886 and is headquartered in Atlanta, Georgia."
       },
       "meta": {
-        "data_coleta": "2026-12-06 18:57:10",
+        "data_coleta": "2026-12-08 00:07:26",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 95.72,
-        "pe_ratio_trailing": 28.235989,
-        "pe_ratio_forward": 27.088217,
-        "pb_ratio": 11.018764,
-        "ps_ratio": 8.06554,
-        "ev_ebitda": 25.213,
-        "ev_receita": 8.615,
+        "preco_atual": 96.34,
+        "pe_ratio_trailing": 28.418877,
+        "pe_ratio_forward": 27.263672,
+        "pb_ratio": 11.090134,
+        "ps_ratio": 8.117783,
+        "ev_ebitda": 25.366,
+        "ev_receita": 8.667,
         "eps_ttm": 3.39,
         "eps_forward": 3.53364,
-        "dividend_yield_ttm_pct": 2.21,
+        "dividend_yield_ttm_pct": 2.2,
         "dividendo_por_acao": 2.12,
         "payout_ratio_pct": 61.95,
         "peg_ratio": 2.59
@@ -2374,8 +2356,8 @@
         "operating_cash_flow_bi": 16.227
       },
       "mercado": {
-        "market_cap_bi": 411.778,
-        "enterprise_value_bi": 439.822,
+        "market_cap_bi": 414.445,
+        "enterprise_value_bi": 442.489,
         "acoes_em_circulacao_bi": 4.302,
         "float_acoes_bi": 3.873,
         "beta": 0.262,
@@ -2392,36 +2374,36 @@
         "anual": [
           {
             "periodo": "2025-12-31",
-            "receita_total_mi": 47941.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 29544.0,
-            "ebitda_mi": 18702.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 13107.0,
             "lucro_operacional_mi": 14911.0,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2024-12-31",
-            "receita_total_mi": 47061.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 28737.0,
-            "ebitda_mi": 15817.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 10631.0,
             "lucro_operacional_mi": 14022.0,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2023-12-31",
-            "receita_total_mi": 45754.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 27234.0,
-            "ebitda_mi": 15607.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 10714.0,
             "lucro_operacional_mi": 13098.0,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2022-12-31",
-            "receita_total_mi": 43004.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 25004.0,
-            "ebitda_mi": 13828.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 9542.0,
             "lucro_operacional_mi": 12042.0,
             "pesquisa_desenv_mi": null
@@ -2439,45 +2421,45 @@
         "trimestral": [
           {
             "periodo": "2026-09-30",
-            "receita_total_mi": 13380.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 8450.0,
-            "ebitda_mi": 5440.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 4009.0,
             "lucro_operacional_mi": 4465.0,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2026-06-30",
-            "receita_total_mi": 13380.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 8415.0,
-            "ebitda_mi": 6110.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 4425.0,
             "lucro_operacional_mi": 4695.0,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2026-03-31",
-            "receita_total_mi": 12472.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 7852.0,
-            "ebitda_mi": 5250.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 3924.0,
             "lucro_operacional_mi": 4372.0,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2025-12-31",
-            "receita_total_mi": 11822.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 7099.0,
-            "ebitda_mi": 3629.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 2271.0,
             "lucro_operacional_mi": 2862.0,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2025-09-30",
-            "receita_total_mi": 12455.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 7658.0,
-            "ebitda_mi": 4842.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 3696.0,
             "lucro_operacional_mi": 4012.0,
             "pesquisa_desenv_mi": null
@@ -2516,15 +2498,15 @@
         "resumo_negocio": "Berkshire Hathaway Inc., together with its subsidiaries, engages in the insurance, freight rail transportation, and utility businesses. The company provides property, casualty, life, accident, and health insurance and reinsurance; operates railroad systems in North America; generates, transmits, stores, and distributes electricity from natural gas, coal, wind, solar, hydroelectric, nuclear, and geothermal sources; operates natural gas distribution and storage facilities, interstate pipelines, liquefied natural gas facilities, and compressor and meter stations; and holds interest in coal mining assets. It manufactures boxed chocolates and other confectionery products; specialty chemicals, metal cutting tools, and components for aerospace and power generation applications; prefabricated and site-built residential homes, flooring products; insulation, roofing, and engineered products; building and engineered components; paints and coatings; and bricks and masonry products, as well as offers manufactured and site-built home construction, and related lending and financial services. In addition, the company provides recreational vehicles, apparel, footwear, toys, jewelry, custom picture framing products, alkaline batteries, logistics services, and professional aviation training and shared aircraft ownership programs; castings, forgings, fasteners/fastener systems, aerostructures, and precision components; and cobalt, nickel, and titanium alloys. Further, it distributes televisions and information, and grocery and non-food consumer products; franchises and services quick service restaurants; and distributes electronic components. Additionally, it retails automobiles; furniture, bedding, and accessories; household appliances, electronics, and floor coverings; watches, home decor and repair services; sells kitchenware; and motorcycle clothing and equipment. The company was incorporated in 1998 and is headquartered in Omaha, Nebraska."
       },
       "meta": {
-        "data_coleta": "2026-12-06 18:57:11",
+        "data_coleta": "2026-12-08 00:07:26",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 581.95,
-        "pe_ratio_trailing": 16.287434,
-        "pe_ratio_forward": 25.505531,
-        "pb_ratio": 0.0010848917,
-        "ps_ratio": 3.1271696,
+        "preco_atual": 576.28,
+        "pe_ratio_trailing": 16.128744,
+        "pe_ratio_forward": 25.257029,
+        "pb_ratio": 0.0010743216,
+        "ps_ratio": 3.0967011,
         "ev_ebitda": -2.04,
         "ev_receita": -0.616,
         "eps_ttm": 35.73,
@@ -2562,8 +2544,8 @@
         "operating_cash_flow_bi": 45.106
       },
       "mercado": {
-        "market_cap_bi": 1236.364,
-        "enterprise_value_bi": -243.568,
+        "market_cap_bi": 1224.318,
+        "enterprise_value_bi": -243.576,
         "acoes_em_circulacao_bi": 1.404,
         "float_acoes_bi": 0.001,
         "beta": 0.549,
@@ -2580,7 +2562,7 @@
         "anual": [
           {
             "periodo": "2025-12-31",
-            "receita_total_mi": 410522.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": null,
             "ebitda_mi": null,
             "lucro_liquido_mi": 66968.0,
@@ -2589,7 +2571,7 @@
           },
           {
             "periodo": "2024-12-31",
-            "receita_total_mi": 424232.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": null,
             "ebitda_mi": null,
             "lucro_liquido_mi": 88995.0,
@@ -2598,7 +2580,7 @@
           },
           {
             "periodo": "2023-12-31",
-            "receita_total_mi": 439337.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": null,
             "ebitda_mi": null,
             "lucro_liquido_mi": 96223.0,
@@ -2607,7 +2589,7 @@
           },
           {
             "periodo": "2022-12-31",
-            "receita_total_mi": 234121.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": null,
             "ebitda_mi": null,
             "lucro_liquido_mi": -22759.0,
@@ -2627,7 +2609,7 @@
         "trimestral": [
           {
             "periodo": "2026-09-30",
-            "receita_total_mi": 117593.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": null,
             "ebitda_mi": null,
             "lucro_liquido_mi": 22112.0,
@@ -2636,7 +2618,7 @@
           },
           {
             "periodo": "2026-06-30",
-            "receita_total_mi": 117885.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": null,
             "ebitda_mi": null,
             "lucro_liquido_mi": 25667.0,
@@ -2645,7 +2627,7 @@
           },
           {
             "periodo": "2026-03-31",
-            "receita_total_mi": 92070.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": null,
             "ebitda_mi": null,
             "lucro_liquido_mi": 10106.0,
@@ -2654,7 +2636,7 @@
           },
           {
             "periodo": "2025-12-31",
-            "receita_total_mi": 111442.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": null,
             "ebitda_mi": null,
             "lucro_liquido_mi": 19199.0,
@@ -2672,19 +2654,10 @@
           },
           {
             "periodo": "2025-06-30",
-            "receita_total_mi": 98879.0,
-            "lucro_bruto_mi": null,
-            "ebitda_mi": null,
-            "lucro_liquido_mi": 12370.0,
-            "lucro_operacional_mi": null,
-            "pesquisa_desenv_mi": null
-          },
-          {
-            "periodo": "2025-03-31",
             "receita_total_mi": null,
             "lucro_bruto_mi": null,
             "ebitda_mi": null,
-            "lucro_liquido_mi": null,
+            "lucro_liquido_mi": 12370.0,
             "lucro_operacional_mi": null,
             "pesquisa_desenv_mi": null
           }
@@ -2704,20 +2677,20 @@
         "resumo_negocio": "Bank of America Corporation, through its subsidiaries, provides various financial products and services for individual consumers, small and middle-market businesses, institutional investors, large corporations, and governments worldwide. It operates through four segments: Consumer Banking, Global Wealth & Investment Management (GWIM), Global Banking, and Global Markets. The Consumer Banking segment offers traditional and money market savings accounts, certificates of deposit and IRAs, checking accounts, and investment accounts and products; credit and debit cards; residential mortgages and home equity loans; and direct and indirect loans. The GWIM segment provides investment management, brokerage, banking, and trust and retirement products and services; wealth management solutions; and customized solutions, including specialty asset management services. The Global Banking segment offers lending products and services, including commercial loans, leases, commitment facilities, trade finance, and commercial real estate and asset-based lending; treasury solutions, and underwriting and advisory services. The Global Markets segment provides market-making, financing, securities clearing, settlement, and custody services; securities and derivative products; and risk management products using interest rate, equity, credit, currency and commodity derivatives, foreign exchange, fixed-income, and mortgage-related products. Bank of America Corporation was founded in 1784 and is based in Charlotte, North Carolina."
       },
       "meta": {
-        "data_coleta": "2026-12-06 18:57:11",
+        "data_coleta": "2026-12-08 00:07:27",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 46.8,
-        "pe_ratio_trailing": 11.169451,
-        "pe_ratio_forward": 9.048706,
-        "pb_ratio": 1.1922047,
-        "ps_ratio": 2.8111408,
+        "preco_atual": 46.54,
+        "pe_ratio_trailing": 11.107399,
+        "pe_ratio_forward": 8.998436,
+        "pb_ratio": 1.1855814,
+        "ps_ratio": 2.7955234,
         "ev_ebitda": null,
-        "ev_receita": 2.494,
+        "ev_receita": 2.478,
         "eps_ttm": 4.19,
         "eps_forward": 5.17201,
-        "dividend_yield_ttm_pct": 2.74,
+        "dividend_yield_ttm_pct": 2.75,
         "dividendo_por_acao": 1.28,
         "payout_ratio_pct": 27.62,
         "peg_ratio": 2.44
@@ -2750,8 +2723,8 @@
         "operating_cash_flow_bi": 41.369
       },
       "mercado": {
-        "market_cap_bi": 322.93,
-        "enterprise_value_bi": 286.454,
+        "market_cap_bi": 321.136,
+        "enterprise_value_bi": 284.66,
         "acoes_em_circulacao_bi": 6.9,
         "float_acoes_bi": 6.873,
         "beta": 1.187,
@@ -2768,7 +2741,7 @@
         "anual": [
           {
             "periodo": "2025-12-31",
-            "receita_total_mi": 113097.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": null,
             "ebitda_mi": null,
             "lucro_liquido_mi": 30509.0,
@@ -2777,7 +2750,7 @@
           },
           {
             "periodo": "2024-12-31",
-            "receita_total_mi": 105856.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": null,
             "ebitda_mi": null,
             "lucro_liquido_mi": 26973.0,
@@ -2786,7 +2759,7 @@
           },
           {
             "periodo": "2023-12-31",
-            "receita_total_mi": 102769.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": null,
             "ebitda_mi": null,
             "lucro_liquido_mi": 26305.0,
@@ -2795,7 +2768,7 @@
           },
           {
             "periodo": "2022-12-31",
-            "receita_total_mi": 94950.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": null,
             "ebitda_mi": null,
             "lucro_liquido_mi": 27528.0,
@@ -2815,7 +2788,7 @@
         "trimestral": [
           {
             "periodo": "2026-09-30",
-            "receita_total_mi": 29958.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": null,
             "ebitda_mi": null,
             "lucro_liquido_mi": 6933.0,
@@ -2823,17 +2796,8 @@
             "pesquisa_desenv_mi": null
           },
           {
-            "periodo": "2026-06-30",
-            "receita_total_mi": null,
-            "lucro_bruto_mi": null,
-            "ebitda_mi": null,
-            "lucro_liquido_mi": null,
-            "lucro_operacional_mi": null,
-            "pesquisa_desenv_mi": null
-          },
-          {
             "periodo": "2026-03-31",
-            "receita_total_mi": 30272.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": null,
             "ebitda_mi": null,
             "lucro_liquido_mi": 8584.0,
@@ -2842,7 +2806,7 @@
           },
           {
             "periodo": "2025-12-31",
-            "receita_total_mi": 31180.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": null,
             "ebitda_mi": null,
             "lucro_liquido_mi": 7528.0,
@@ -2851,7 +2815,7 @@
           },
           {
             "periodo": "2025-09-30",
-            "receita_total_mi": 29040.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": null,
             "ebitda_mi": null,
             "lucro_liquido_mi": 8332.0,
@@ -2860,7 +2824,7 @@
           },
           {
             "periodo": "2025-06-30",
-            "receita_total_mi": 27443.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": null,
             "ebitda_mi": null,
             "lucro_liquido_mi": 7170.0,
@@ -2892,19 +2856,19 @@
         "resumo_negocio": "Apple Inc. designs, manufactures, and markets smartphones, personal computers, tablets, wearables, and accessories. The company offers iPhone, a line of smartphones; Mac, a line of personal computers; iPad, a line of multi-purpose tablets; and wearables, home, and accessories, including Apple Watch, AirPods, Beats products, Apple Vision Pro, Apple TV 4K, HomePod, and Apple HomeView, as well as Apple branded and third-party accessories. It also provides advertising services comprising third-party licensing arrangements and own advertising platforms; AppleCare and cloud services; and payment services, including Apple Card and Apple Pay. In addition, the company operates App Store that allow customers to discover and download applications and digital content, such as books, music, video, games, and podcasts. Further, it provides digital content through subscription-based services, including Apple Arcade, a game service; Apple Fitness+, a personalized fitness service; Apple Music, which offers users a curated listening experience; Apple News+, a news and magazine service; and Apple TV, which offers original content and live sports. The company sells its products and resells third-party products through its retail and online stores, and direct sales force; its services through its various service platforms; and third-party cellular network carriers and other resellers. It serves consumer, small and mid-sized business, education, enterprise, and government markets. The company operates in North and South America, European countries, India, the Middle East, Africa, China mainland, Hong Kong, Taiwan, Japan, Australia, New Zealand, and rest of Asia. The company was formerly known as Apple Computer, Inc. and changed its name to Apple Inc. in January 2007. Apple Inc. was founded in 1976 and is headquartered in Cupertino, California."
       },
       "meta": {
-        "data_coleta": "2026-12-06 18:57:12",
+        "data_coleta": "2026-12-08 00:07:27",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 345.87,
-        "pe_ratio_trailing": 38.51559,
-        "pe_ratio_forward": 32.713406,
-        "pb_ratio": 44.842476,
-        "ps_ratio": 10.496844,
-        "ev_ebitda": 29.53,
-        "ev_receita": 10.576,
+        "preco_atual": 349.46,
+        "pe_ratio_trailing": 38.915367,
+        "pe_ratio_forward": 33.044018,
+        "pb_ratio": 45.307922,
+        "ps_ratio": 10.605797,
+        "ev_ebitda": 29.834,
+        "ev_receita": 10.685,
         "eps_ttm": 8.98,
-        "eps_forward": 10.57273,
+        "eps_forward": 10.57559,
         "dividend_yield_ttm_pct": 0.31,
         "dividendo_por_acao": 1.08,
         "payout_ratio_pct": 11.8,
@@ -2938,8 +2902,8 @@
         "operating_cash_flow_bi": 145.097
       },
       "mercado": {
-        "market_cap_bi": 5026.246,
-        "enterprise_value_bi": 5064.003,
+        "market_cap_bi": 5078.416,
+        "enterprise_value_bi": 5116.173,
         "acoes_em_circulacao_bi": 14.532,
         "float_acoes_bi": 14.507,
         "beta": 1.071,
@@ -2956,36 +2920,36 @@
         "anual": [
           {
             "periodo": "2026-09-30",
-            "receita_total_mi": 478834.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 233602.0,
-            "ebitda_mi": 171486.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 132175.0,
             "lucro_operacional_mi": 158063.0,
             "pesquisa_desenv_mi": 45765.0
           },
           {
             "periodo": "2025-09-30",
-            "receita_total_mi": 416161.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 195201.0,
-            "ebitda_mi": 144748.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 112010.0,
             "lucro_operacional_mi": 133050.0,
             "pesquisa_desenv_mi": 34550.0
           },
           {
             "periodo": "2024-09-30",
-            "receita_total_mi": 391035.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 180683.0,
-            "ebitda_mi": 134661.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 93736.0,
             "lucro_operacional_mi": 123216.0,
             "pesquisa_desenv_mi": 31370.0
           },
           {
             "periodo": "2023-09-30",
-            "receita_total_mi": 383285.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 169148.0,
-            "ebitda_mi": 125820.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 96995.0,
             "lucro_operacional_mi": 114301.0,
             "pesquisa_desenv_mi": 29915.0
@@ -3003,57 +2967,48 @@
         "trimestral": [
           {
             "periodo": "2026-09-30",
-            "receita_total_mi": 114477.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 54820.0,
-            "ebitda_mi": 39081.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 30711.0,
             "lucro_operacional_mi": 35631.0,
             "pesquisa_desenv_mi": 11730.0
           },
           {
             "periodo": "2026-06-30",
-            "receita_total_mi": 109417.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 54770.0,
-            "ebitda_mi": 39015.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 29789.0,
             "lucro_operacional_mi": 35695.0,
             "pesquisa_desenv_mi": 11729.0
           },
           {
             "periodo": "2026-03-31",
-            "receita_total_mi": 111184.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 54781.0,
-            "ebitda_mi": 39324.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 29578.0,
             "lucro_operacional_mi": 35885.0,
             "pesquisa_desenv_mi": 11419.0
           },
           {
             "periodo": "2025-12-31",
-            "receita_total_mi": 143756.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 69231.0,
-            "ebitda_mi": 54066.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 42097.0,
             "lucro_operacional_mi": 50852.0,
             "pesquisa_desenv_mi": 10887.0
           },
           {
             "periodo": "2025-09-30",
-            "receita_total_mi": 102466.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 48341.0,
-            "ebitda_mi": 35554.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 27466.0,
             "lucro_operacional_mi": 32427.0,
             "pesquisa_desenv_mi": 8866.0
-          },
-          {
-            "periodo": "2025-06-30",
-            "receita_total_mi": null,
-            "lucro_bruto_mi": null,
-            "ebitda_mi": null,
-            "lucro_liquido_mi": null,
-            "lucro_operacional_mi": null,
-            "pesquisa_desenv_mi": null
           }
         ]
       }
@@ -3071,20 +3026,20 @@
         "resumo_negocio": "Microsoft Corporation, a technology company, develops and supports a portfolio of technology solutions for individuals and businesses worldwide. Its products include operating systems, server applications, business solution applications, software development tools, desktop and server management tools, and video games; and devices, such as PCs, tablets, gaming and entertainment consoles, other intelligent devices, and related accessories. The company's Productivity and Business Processes segment offers Microsoft 365 Commercial, Enterprise Mobility + Security, Power BI, Exchange, SharePoint, Microsoft Teams, Microsoft 365 Security and Compliance, Microsoft 365 Copilot, and Windows Commercial on-premises and Office licensed on-premises. This segment also provides Microsoft 365 Consumer products and cloud services; LinkedIn, including talent solutions, marketing solutions, subscriptions, and sales solutions; Dynamics 365, a set of cloud-based applications; and on-premises ERP and CRM applications. Its Intelligent Cloud segment offers server products and cloud services; cloud and AI consumption-based services, GitHub cloud services, health and life sciences cloud services, as well as virtual desktop offerings, and other cloud services; SQL Server, Windows Server, Visual Studio, System Center, and related client access licenses; and enterprise support services, industry solutions, Microsoft partner network, and learning experience. The company's More Personal Computing segment provides Windows OEM licensing and devices comprising Surface and PC accessories; XBOX hardware, and XBOX first- and third-party content and services; XBOX Game Pass and other subscriptions; XBOX Cloud Gaming, advertising, and other cloud services; and search advertising consisting of Bing, Copilot, Microsoft News, Microsoft Edge, and third-party affiliates. It sells its products through partners and retail networks. The company was founded in 1975 and is headquartered in Redmond, Washington."
       },
       "meta": {
-        "data_coleta": "2026-12-06 18:57:12",
+        "data_coleta": "2026-12-08 00:07:28",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 450.0,
-        "pe_ratio_trailing": 23.486431,
-        "pe_ratio_forward": 18.573696,
-        "pb_ratio": 7.1032815,
-        "ps_ratio": 9.64594,
+        "preco_atual": 458.57,
+        "pe_ratio_trailing": 23.933716,
+        "pe_ratio_forward": 18.94623,
+        "pb_ratio": 7.2385597,
+        "ps_ratio": 9.829641,
         "ev_ebitda": 16.584,
         "ev_receita": 9.846,
         "eps_ttm": 19.16,
-        "eps_forward": 24.22781,
-        "dividend_yield_ttm_pct": 0.87,
+        "eps_forward": 24.20376,
+        "dividend_yield_ttm_pct": 0.85,
         "dividendo_por_acao": 3.92,
         "payout_ratio_pct": 19.0,
         "peg_ratio": 1.48
@@ -3117,7 +3072,7 @@
         "operating_cash_flow_bi": 195.878
       },
       "mercado": {
-        "market_cap_bi": 3341.788,
+        "market_cap_bi": 3405.43,
         "enterprise_value_bi": 3411.21,
         "acoes_em_circulacao_bi": 7.426,
         "float_acoes_bi": 7.415,
@@ -3135,36 +3090,36 @@
         "anual": [
           {
             "periodo": "2026-06-30",
-            "receita_total_mi": 331839.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 225465.0,
-            "ebitda_mi": 207519.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 133749.0,
             "lucro_operacional_mi": 155237.0,
             "pesquisa_desenv_mi": 35562.0
           },
           {
             "periodo": "2025-06-30",
-            "receita_total_mi": 281724.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 193893.0,
-            "ebitda_mi": 155445.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 101832.0,
             "lucro_operacional_mi": 128528.0,
             "pesquisa_desenv_mi": 32488.0
           },
           {
             "periodo": "2024-06-30",
-            "receita_total_mi": 245122.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 171008.0,
-            "ebitda_mi": 131680.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 88136.0,
             "lucro_operacional_mi": 109433.0,
             "pesquisa_desenv_mi": 29510.0
           },
           {
             "periodo": "2023-06-30",
-            "receita_total_mi": 211915.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 146052.0,
-            "ebitda_mi": 105140.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 72361.0,
             "lucro_operacional_mi": 88523.0,
             "pesquisa_desenv_mi": 27195.0
@@ -3173,45 +3128,45 @@
         "trimestral": [
           {
             "periodo": "2026-09-30",
-            "receita_total_mi": 92279.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 62559.0,
-            "ebitda_mi": 58567.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 36629.0,
             "lucro_operacional_mi": 45915.0,
             "pesquisa_desenv_mi": 9047.0
           },
           {
             "periodo": "2026-06-30",
-            "receita_total_mi": 90007.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 60482.0,
-            "ebitda_mi": 55908.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 35766.0,
             "lucro_operacional_mi": 40603.0,
             "pesquisa_desenv_mi": 9997.0
           },
           {
             "periodo": "2026-03-31",
-            "receita_total_mi": 82886.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 56058.0,
-            "ebitda_mi": 50285.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 31778.0,
             "lucro_operacional_mi": 38398.0,
             "pesquisa_desenv_mi": 8915.0
           },
           {
             "periodo": "2025-12-31",
-            "receita_total_mi": 81273.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 55295.0,
-            "ebitda_mi": 58180.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 38458.0,
             "lucro_operacional_mi": 38275.0,
             "pesquisa_desenv_mi": 8504.0
           },
           {
             "periodo": "2025-09-30",
-            "receita_total_mi": 77673.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 53630.0,
-            "ebitda_mi": 43146.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 27747.0,
             "lucro_operacional_mi": 37961.0,
             "pesquisa_desenv_mi": 8146.0
@@ -3232,20 +3187,20 @@
         "resumo_negocio": "NVIDIA Corporation operates as a data center scale AI infrastructure company in the United States, Taiwan, China, Hong Kong, Europe, and internationally. It operates through Compute & Networking, and Graphics segments. The Compute & Networking segment provides data center accelerated computing and networking platforms and artificial intelligence solutions and software, and automotive platforms and autonomous and electric vehicle solutions, including software. The Graphics segment offers GeForce GPUs for gaming and PCs; Quadro/NVIDIA RTX GPUs for enterprise workstation graphics. The company's products are used in gaming, professional visualization, data center, and automotive markets. It sells its products to original equipment manufacturers, original device manufacturers, system integrators and distributors, independent software vendors, cloud service providers, add-in board manufacturers, distributors, automotive manufacturers and tier-1 automotive suppliers, and other ecosystem participants. It has a collaboration with Cisco to develop Ultra-Dense Small Form Factor Pluggable (USFP), a high-density optical module pluggable transceiver. It has a collaboration with ChipAgents to develop Build-A-Chip-Bench, a benchmark for AI agents carrying chip design tasks and The Company has a strategic alliance with MediaTek to build the next generations of AI computing platforms. NVIDIA Corporation was incorporated in 1993 and is headquartered in Santa Clara, California."
       },
       "meta": {
-        "data_coleta": "2026-12-06 18:57:12",
+        "data_coleta": "2026-12-08 00:07:28",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 138.81,
-        "pe_ratio_trailing": 14.909774,
-        "pe_ratio_forward": 8.359389,
-        "pb_ratio": 12.548364,
-        "ps_ratio": 9.2641535,
-        "ev_ebitda": 13.509,
-        "ev_receita": 9.084,
+        "preco_atual": 130.87,
+        "pe_ratio_trailing": 14.056927,
+        "pe_ratio_forward": 7.881228,
+        "pb_ratio": 11.83059,
+        "ps_ratio": 8.73424,
+        "ev_ebitda": 12.723,
+        "ev_receita": 8.555,
         "eps_ttm": 9.31,
         "eps_forward": 16.60528,
-        "dividend_yield_ttm_pct": 0.72,
+        "dividend_yield_ttm_pct": 0.76,
         "dividendo_por_acao": 1.0,
         "payout_ratio_pct": 3.54,
         "peg_ratio": 0.17
@@ -3278,8 +3233,8 @@
         "operating_cash_flow_bi": 158.863
       },
       "mercado": {
-        "market_cap_bi": 3351.845,
-        "enterprise_value_bi": 3286.571,
+        "market_cap_bi": 3160.118,
+        "enterprise_value_bi": 3095.169,
         "acoes_em_circulacao_bi": 24.147,
         "float_acoes_bi": 23.188,
         "beta": 2.318,
@@ -3296,36 +3251,36 @@
         "anual": [
           {
             "periodo": "2026-01-31",
-            "receita_total_mi": 215938.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 153463.0,
-            "ebitda_mi": 144552.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 120067.0,
             "lucro_operacional_mi": 130387.0,
             "pesquisa_desenv_mi": 18497.0
           },
           {
             "periodo": "2025-01-31",
-            "receita_total_mi": 130497.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 97858.0,
-            "ebitda_mi": 86137.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 72880.0,
             "lucro_operacional_mi": 81453.0,
             "pesquisa_desenv_mi": 12914.0
           },
           {
             "periodo": "2024-01-31",
-            "receita_total_mi": 60922.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 44301.0,
-            "ebitda_mi": 35583.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 29760.0,
             "lucro_operacional_mi": 32972.0,
             "pesquisa_desenv_mi": 8675.0
           },
           {
             "periodo": "2023-01-31",
-            "receita_total_mi": 26974.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 15356.0,
-            "ebitda_mi": 5986.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 4368.0,
             "lucro_operacional_mi": 5577.0,
             "pesquisa_desenv_mi": 7339.0
@@ -3342,55 +3297,46 @@
         ],
         "trimestral": [
           {
-            "periodo": "2026-10-31",
-            "receita_total_mi": null,
-            "lucro_bruto_mi": null,
-            "ebitda_mi": null,
-            "lucro_liquido_mi": null,
-            "lucro_operacional_mi": null,
-            "pesquisa_desenv_mi": null
-          },
-          {
             "periodo": "2026-07-31",
-            "receita_total_mi": 96221.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 72142.0,
-            "ebitda_mi": 72861.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 59688.0,
             "lucro_operacional_mi": 63734.0,
             "pesquisa_desenv_mi": 7054.0
           },
           {
             "periodo": "2026-04-30",
-            "receita_total_mi": 81615.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 61157.0,
-            "ebitda_mi": 71002.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 58321.0,
             "lucro_operacional_mi": 53536.0,
             "pesquisa_desenv_mi": 6321.0
           },
           {
             "periodo": "2026-01-31",
-            "receita_total_mi": 68127.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 51093.0,
-            "ebitda_mi": 51283.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 42960.0,
             "lucro_operacional_mi": 44299.0,
             "pesquisa_desenv_mi": 5512.0
           },
           {
             "periodo": "2025-10-31",
-            "receita_total_mi": 57006.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 41849.0,
-            "ebitda_mi": 38748.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 31910.0,
             "lucro_operacional_mi": 36010.0,
             "pesquisa_desenv_mi": 4705.0
           },
           {
             "periodo": "2025-07-31",
-            "receita_total_mi": 46743.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 33853.0,
-            "ebitda_mi": 31937.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 26422.0,
             "lucro_operacional_mi": 28440.0,
             "pesquisa_desenv_mi": 4291.0
@@ -3411,20 +3357,20 @@
         "resumo_negocio": "Chevron Corporation, through its subsidiaries, engages in the integrated energy and chemicals operations. It operates through Upstream and Downstream segments. The Upstream segment engages in the exploration for, development, production, and transportation of crude oil and natural gas; processing, liquefaction, transportation, and regasification of liquefied natural gas; transportation of crude oil through pipelines; transportation, storage, and marketing of natural gas; carbon capture and storage; and operation of a gas-to-liquids plant. The Downstream segment refines crude oil into petroleum products; markets crude oil, refined products, and lubricants; manufactures and markets renewable fuels; transports crude oil and refined products through pipeline, marine vessel, motor equipment, and rail car; and manufactures and markets commodity petrochemicals, plastics for industrial uses, and fuel and lubricant additives. The company operates in North America, South America, Europe, Africa, Asia, and Australia. The company was formerly known as ChevronTexaco Corporation and changed its name to Chevron Corporation in May 2005. Chevron Corporation was founded in 1879 and is headquartered in Houston, Texas."
       },
       "meta": {
-        "data_coleta": "2026-12-06 18:57:13",
+        "data_coleta": "2026-12-08 00:07:29",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 212.31,
-        "pe_ratio_trailing": 15.832214,
-        "pe_ratio_forward": 12.822348,
-        "pb_ratio": 2.131819,
-        "ps_ratio": 1.8309739,
+        "preco_atual": 212.02,
+        "pe_ratio_trailing": 15.453353,
+        "pe_ratio_forward": 12.863973,
+        "pb_ratio": 2.1289072,
+        "ps_ratio": 1.8284731,
         "ev_ebitda": 7.586,
         "ev_receita": 1.948,
-        "eps_ttm": 13.41,
-        "eps_forward": 16.55781,
-        "dividend_yield_ttm_pct": 3.35,
+        "eps_ttm": 13.72,
+        "eps_forward": 16.48169,
+        "dividend_yield_ttm_pct": 3.36,
         "dividendo_por_acao": 7.12,
         "payout_ratio_pct": 51.76,
         "peg_ratio": 0.73
@@ -3457,7 +3403,7 @@
         "operating_cash_flow_bi": 51.95
       },
       "mercado": {
-        "market_cap_bi": 414.271,
+        "market_cap_bi": 413.705,
         "enterprise_value_bi": 440.651,
         "acoes_em_circulacao_bi": 1.951,
         "float_acoes_bi": 1.858,
@@ -3475,36 +3421,36 @@
         "anual": [
           {
             "periodo": "2025-12-31",
-            "receita_total_mi": 184432.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 56086.0,
-            "ebitda_mi": 41417.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 12299.0,
             "lucro_operacional_mi": 16674.0,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2024-12-31",
-            "receita_total_mi": 193414.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 56926.0,
-            "ebitda_mi": 45811.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 17661.0,
             "lucro_operacional_mi": 18917.0,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2023-12-31",
-            "receita_total_mi": 196913.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 60391.0,
-            "ebitda_mi": 47815.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 21369.0,
             "lucro_operacional_mi": 26229.0,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2022-12-31",
-            "receita_total_mi": 235717.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 73982.0,
-            "ebitda_mi": 65485.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 35465.0,
             "lucro_operacional_mi": 39950.0,
             "pesquisa_desenv_mi": null
@@ -3513,45 +3459,45 @@
         "trimestral": [
           {
             "periodo": "2026-09-30",
-            "receita_total_mi": 65237.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 22431.0,
-            "ebitda_mi": 20404.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 9924.0,
             "lucro_operacional_mi": 11385.0,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2026-06-30",
-            "receita_total_mi": 67199.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 24510.0,
-            "ebitda_mi": 23034.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 12072.0,
             "lucro_operacional_mi": 14276.0,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2026-03-31",
-            "receita_total_mi": 47556.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 13483.0,
-            "ebitda_mi": 10183.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 2210.0,
             "lucro_operacional_mi": 3222.0,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2025-12-31",
-            "receita_total_mi": 45787.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 14555.0,
-            "ebitda_mi": 10924.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 2770.0,
             "lucro_operacional_mi": 4023.0,
             "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2025-09-30",
-            "receita_total_mi": 48169.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 14990.0,
-            "ebitda_mi": 11810.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 3539.0,
             "lucro_operacional_mi": 4297.0,
             "pesquisa_desenv_mi": null
@@ -3572,19 +3518,19 @@
         "resumo_negocio": "AstraZeneca PLC, a biopharmaceutical company, focuses on the discovery, development, manufacture, and commercialization of prescription medicines. The company offers Imjudo, Datroway, Iressa, Tagrisso, Imfinzi, Lynparza, Calquence, Enhertu, Orpathys, Truqap, Zoladex, Faslodex, Crestor, Andexxa, Onglyza, Symlin, XIGDUO XR, Atacand, Atacand HCT, Atacand Plus, Farxiga/Forxiga, Plendil, Modip, Splendil, Munobal, Flodil, Tenormin, Tenormine, Prenormine, Atenol, Zestril, Brilinta/Brilique, Komboglyze, Qtern, Wainua, Byetta, Lokelma, Seloken ZOK, Toprol-XL, Betaloc ZOK, XIGDUO, Accolate, Accoleit, Vanticon, Bricanyl Respules, Eklira Genuair/Tudorza/Bretaris, Pulmicort Turbuhaler, Symbicort Turbuhaler, Airsupra, Bricanyl Turbuhaler, Fasenra, Rhinocort, Tezspire, Bevespi Aerosphere, Daliresp/Daxas, Oxis Turbuhaler, Saphnelo, Breztri Aerosphere, Duaklir Genuair, Pulmicort Respules, and Symbicort pMDI. It also provides Beyfortus, Kavigale, Evusheld, Fluenz/FluMist, Synagis, Kanuma, Ultomiris, Koselugo, Voydeya, Soliris, Strensiq, Nexium, and other medicines. The company offers its products for ocology, cardiovascular, renal and metabolism, respiratory & immunology, vaccines and immune, and therapies for rare diseases. It serves primary and specialty care physicians through distributors and local representative offices in the United Kingdom, USA, rest of Europe, Asia, Africa, and Australasia. It has a strategic agreement with Tempus and Pathos to develop the multimodal foundation model in oncology; CSPC Pharmaceutical Group Limited to advance the discovery and development of oral candidates; Nucs AI Inc. to develop AI-driven Response Prediction for Therapeutic Radioconjugates; and Carterra, Inc. to advances lab-in-the-loop drug discovery through new scientific research collaboration. The company was formerly known as Zeneca Group PLC and changed its name to AstraZeneca PLC in April 1999. AstraZeneca PLC was incorporated in 1992 and is based in Cambridge, the United Kingdom."
       },
       "meta": {
-        "data_coleta": "2026-12-06 18:57:14",
+        "data_coleta": "2026-12-08 00:07:30",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 189.13,
-        "pe_ratio_trailing": 26.75106,
-        "pe_ratio_forward": 16.712513,
-        "pb_ratio": 5.670894,
-        "ps_ratio": 4.701949,
+        "preco_atual": 189.3,
+        "pe_ratio_trailing": 26.775106,
+        "pe_ratio_forward": 16.816696,
+        "pb_ratio": 5.6759915,
+        "ps_ratio": 4.7061753,
         "ev_ebitda": 15.018,
         "ev_receita": 5.123,
         "eps_ttm": 7.07,
-        "eps_forward": 11.31667,
+        "eps_forward": 11.25667,
         "dividend_yield_ttm_pct": 1.69,
         "dividendo_por_acao": 3.2,
         "payout_ratio_pct": 45.38,
@@ -3618,7 +3564,7 @@
         "operating_cash_flow_bi": 13.232
       },
       "mercado": {
-        "market_cap_bi": 293.326,
+        "market_cap_bi": 293.59,
         "enterprise_value_bi": 319.586,
         "acoes_em_circulacao_bi": 1.551,
         "float_acoes_bi": 1.543,
@@ -3636,36 +3582,36 @@
         "anual": [
           {
             "periodo": "2025-12-31",
-            "receita_total_mi": 58739.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 48106.0,
-            "ebitda_mi": 19506.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 10225.0,
             "lucro_operacional_mi": 13327.0,
             "pesquisa_desenv_mi": 14232.0
           },
           {
             "periodo": "2024-12-31",
-            "receita_total_mi": 54073.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 43866.0,
-            "ebitda_mi": 15438.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 7035.0,
             "lucro_operacional_mi": 10251.0,
             "pesquisa_desenv_mi": 13583.0
           },
           {
             "periodo": "2023-12-31",
-            "receita_total_mi": 45811.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 37543.0,
-            "ebitda_mi": 13875.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 5955.0,
             "lucro_operacional_mi": 8722.0,
             "pesquisa_desenv_mi": 10935.0
           },
           {
             "periodo": "2022-12-31",
-            "receita_total_mi": 44351.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 31960.0,
-            "ebitda_mi": 9085.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 3288.0,
             "lucro_operacional_mi": 4512.0,
             "pesquisa_desenv_mi": 9762.0
@@ -3683,45 +3629,45 @@
         "trimestral": [
           {
             "periodo": "2026-09-30",
-            "receita_total_mi": 16209.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 13263.0,
-            "ebitda_mi": 6040.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 3117.0,
             "lucro_operacional_mi": 4387.0,
             "pesquisa_desenv_mi": 3894.0
           },
           {
             "periodo": "2026-06-30",
-            "receita_total_mi": 15384.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 12861.0,
-            "ebitda_mi": 5163.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 2507.0,
             "lucro_operacional_mi": 3164.0,
             "pesquisa_desenv_mi": 4053.0
           },
           {
             "periodo": "2026-03-31",
-            "receita_total_mi": 15288.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 12610.0,
-            "ebitda_mi": 5673.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 3080.0,
             "lucro_operacional_mi": 4246.0,
             "pesquisa_desenv_mi": 3492.0
           },
           {
             "periodo": "2025-12-31",
-            "receita_total_mi": 15503.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 12385.0,
-            "ebitda_mi": 4381.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 2326.0,
             "lucro_operacional_mi": 2978.0,
             "pesquisa_desenv_mi": 3862.0
           },
           {
             "periodo": "2025-09-30",
-            "receita_total_mi": 15191.0,
+            "receita_total_mi": null,
             "lucro_bruto_mi": 12390.0,
-            "ebitda_mi": 5227.0,
+            "ebitda_mi": null,
             "lucro_liquido_mi": 2533.0,
             "lucro_operacional_mi": 3583.0,
             "pesquisa_desenv_mi": 3663.0

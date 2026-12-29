@@ -2,7 +2,7 @@
   "_metadados": {
     "script": "Análise Fundamentalista de Ações",
     "versao": "1.1",
-    "data_execucao": "2026-12-28 21:14:36",
+    "data_execucao": "2026-12-29 18:23:01",
     "total_ativos": 21,
     "sucesso": 21,
     "falhas": 0,
@@ -46,23 +46,23 @@
         "resumo_negocio": "Banco do Brasil S.A., together with its subsidiaries, provides banking products and services for individuals, companies, and public sectors in Brazil and internationally. The company operates through Banking, Investments, Fund Management, Insurance (including insurance, private pension funds and capitalization) and Electronic Payments segments. Its Banking segment offers various products and services, including deposits, loans, and other services to retail, wholesale, and public sectors. This segment also engages in the business with micro-entrepreneurs and other activities through banking correspondents. Its Investments segment engages in the structuring and distribution of debt and equity instruments in the primary and secondary markets; and provision of financial services. The company's Fund Management segment is involved in the purchase, sale, and custody of securities and portfolio management; and the structuring, organization, and management of investment funds and clubs. Its Insurance segment provides life, property, and automobile insurance products, as well as private pension and capitalization plans. The company's Electronic Payment segment provides capture, transmission, processing, and financial settlement services for electronic payment transactions. Its Other segment engages in the provision of credit recovery and consortium management services. This segment is also involved in the development, manufacturing, sale, rental, and integration of digital electronic systems, peripherals, programs, inputs, and computing supplies. The company was incorporated in 1808 and is headquartered in Brasília, Brazil."
       },
       "meta": {
-        "data_coleta": "2026-12-28 21:14:27",
+        "data_coleta": "2026-12-29 18:22:49",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 14.48,
-        "pe_ratio_trailing": 7.5025907,
-        "pe_ratio_forward": 5.2016535,
-        "pb_ratio": 0.45383313,
-        "ps_ratio": 1.1657056,
+        "preco_atual": 14.8,
+        "pe_ratio_trailing": 7.668394,
+        "pe_ratio_forward": 5.685463,
+        "pb_ratio": 0.4638626,
+        "ps_ratio": 1.1914669,
         "ev_ebitda": null,
-        "ev_receita": 13.335,
+        "ev_receita": 13.344,
         "eps_ttm": 1.93,
-        "eps_forward": 2.78373,
-        "dividend_yield_ttm_pct": 0.97,
+        "eps_forward": 2.60313,
+        "dividend_yield_ttm_pct": 0.95,
         "dividendo_por_acao": 0.14,
         "payout_ratio_pct": 10.89,
-        "peg_ratio": 4.15
+        "peg_ratio": 4.18
       },
       "rentabilidade": {
         "gross_margin_pct": 0.0,
@@ -92,19 +92,19 @@
         "operating_cash_flow_bi": 32.939
       },
       "mercado": {
-        "market_cap_bi": 82.665,
-        "enterprise_value_bi": 945.633,
+        "market_cap_bi": 84.492,
+        "enterprise_value_bi": 946.261,
         "acoes_em_circulacao_bi": 5.709,
         "float_acoes_bi": 2.588,
         "beta": 0.374,
         "52w_max": 27.81,
         "52w_min": 14.02,
-        "media_50d": 16.8912,
-        "media_200d": 20.31745,
-        "volume_medio_30d": 56379325,
+        "media_50d": 16.707,
+        "media_200d": 20.27265,
+        "volume_medio_30d": 56098235,
         "short_ratio": null,
         "insider_ownership_pct": 50.0,
-        "institutional_ownership_pct": 17.52
+        "institutional_ownership_pct": 17.61
       },
       "historico_financeiro": {
         "anual": [
@@ -225,23 +225,23 @@
         "resumo_negocio": "Itaú Unibanco Holding S.A. provides various financial products and services to personal and corporate customers in Brazil and internationally. It operates through three segments: Retail Business, Wholesale Business and Activities with the Market + Corporation. The company offers current accounts; funds management; payments and collections; loans; credit and debit cards; investment and commercial banking services; real estate lending and financing services; economic, financial and brokerage advisory; and leasing and foreign exchange services. The company also provides non-life insurance products covering loss, damage, or liability for objects or people, as well as life insurance products covering death and personal accidents. It serves retail customers, account and non-account holders, individuals and legal entities, high income clients, microenterprises, and small companies, as well as middle-market companies and high net worth institutional clients. The company was formerly known as Itaú Unibanco Banco Múltiplo S.A. and changed its name to Itaú Unibanco Holding S.A. in April 2009. The company was incorporated in 1924 and is headquartered in São Paulo, Brazil. Itaú Unibanco Holding S.A. is a subsidiary of IUPAR - Itaú Unibanco Participações S.A."
       },
       "meta": {
-        "data_coleta": "2026-12-28 21:14:27",
+        "data_coleta": "2026-12-29 18:22:49",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 39.27,
-        "pe_ratio_trailing": 9.283688,
-        "pe_ratio_forward": 7.93715,
-        "pb_ratio": 1.88789,
-        "ps_ratio": 2.942294,
+        "preco_atual": 39.32,
+        "pe_ratio_trailing": 9.295508,
+        "pe_ratio_forward": 7.9472556,
+        "pb_ratio": 1.8902937,
+        "ps_ratio": 2.94604,
         "ev_ebitda": null,
-        "ev_receita": 6.888,
+        "ev_receita": 6.896,
         "eps_ttm": 4.23,
         "eps_forward": 4.94762,
         "dividend_yield_ttm_pct": 0.56,
         "dividendo_por_acao": 0.22,
         "payout_ratio_pct": 72.25,
-        "peg_ratio": 0.92
+        "peg_ratio": 0.93
       },
       "rentabilidade": {
         "gross_margin_pct": 0.0,
@@ -271,19 +271,19 @@
         "operating_cash_flow_bi": -48.15
       },
       "mercado": {
-        "market_cap_bi": 432.835,
-        "enterprise_value_bi": 1013.288,
+        "market_cap_bi": 433.386,
+        "enterprise_value_bi": 1014.5,
         "acoes_em_circulacao_bi": 5.404,
         "float_acoes_bi": 5.85,
         "beta": 0.147,
         "52w_max": 50.85,
         "52w_min": 37.35,
-        "media_50d": 41.2906,
-        "media_200d": 42.02425,
-        "volume_medio_30d": 35088245,
+        "media_50d": 41.1104,
+        "media_200d": 42.0074,
+        "volume_medio_30d": 34962732,
         "short_ratio": null,
         "insider_ownership_pct": 0.22,
-        "institutional_ownership_pct": 45.26
+        "institutional_ownership_pct": 45.34
       },
       "historico_financeiro": {
         "anual": [
@@ -404,23 +404,23 @@
         "resumo_negocio": "BB Seguridade Participações S.A., through its subsidiaries operates in the insurance, pension plans, and bonds, businesses in Brazil. The company operates through two segments, Insurance and Brokerage. The Insurance segment offers insurance products and services, including life, property and vehicle insurance, property insurance, rural, special risks and financial, transport, hulls, and housing people, as well as supplementary pension, dental, and capitalization plans. Its Brokerage segment engages in the brokerage and administration, implementation, promotion, and viability of insurance businesses in the basic, life, and capitalization sectors, as well as open pension plans and dental plans. The company was founded in 1981 and is headquartered in Brasília, Brazil. BB Seguridade Participações S.A. operates as a subsidiary of Banco do Brasil S.A."
       },
       "meta": {
-        "data_coleta": "2026-12-28 21:14:28",
+        "data_coleta": "2026-12-29 18:22:50",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 36.85,
-        "pe_ratio_trailing": 7.7742615,
-        "pe_ratio_forward": 8.51283,
-        "pb_ratio": 5.3075037,
-        "ps_ratio": 6.8688054,
-        "ev_ebitda": 6.612,
-        "ev_receita": 6.32,
+        "preco_atual": 37.3,
+        "pe_ratio_trailing": 7.8691983,
+        "pe_ratio_forward": 8.616786,
+        "pb_ratio": 5.3723173,
+        "ps_ratio": 6.9526854,
+        "ev_ebitda": 6.727,
+        "ev_receita": 6.43,
         "eps_ttm": 4.74,
         "eps_forward": 4.32876,
-        "dividend_yield_ttm_pct": 12.46,
+        "dividend_yield_ttm_pct": 12.31,
         "dividendo_por_acao": 4.59,
         "payout_ratio_pct": 96.84,
-        "peg_ratio": 0.36
+        "peg_ratio": 0.37
       },
       "rentabilidade": {
         "gross_margin_pct": 98.31,
@@ -450,19 +450,19 @@
         "operating_cash_flow_bi": 3.271
       },
       "mercado": {
-        "market_cap_bi": 71.535,
-        "enterprise_value_bi": 65.821,
+        "market_cap_bi": 72.409,
+        "enterprise_value_bi": 66.966,
         "acoes_em_circulacao_bi": 1.941,
         "float_acoes_bi": 0.616,
         "beta": 0.061,
         "52w_max": 44.34,
         "52w_min": 33.02,
-        "media_50d": 38.2026,
-        "media_200d": 37.8757,
-        "volume_medio_30d": 7282796,
+        "media_50d": 38.1082,
+        "media_200d": 37.88665,
+        "volume_medio_30d": 7271613,
         "short_ratio": null,
         "insider_ownership_pct": 68.25,
-        "institutional_ownership_pct": 13.71
+        "institutional_ownership_pct": 13.72
       },
       "historico_financeiro": {
         "anual": [
@@ -592,20 +592,20 @@
         "resumo_negocio": "WEG S.A. produces and sells capital goods in Brazil and internationally. The company offers electric motors, generators, and transformers; reducers and gearmotors; hydraulic and steam turbines; frequency converters, starters engines and switching devices; control and protection of electrical circuits for industrial automation; sockets and switches; and solutions for electric traction of heavy vehicles, utility and locomotives, and electric propulsion of naval transport. It also provides solutions for generating renewable and distributed energy, in small hydroelectric plants, biomass, wind and solar; solutions for industry; UPSs and alternators for generator sets; substations electrical, conventional and mobile; industrial electronic systems; industrial paints, varnishes, and paints for automotive repainting. WEG S.A. was founded in 1961 and is headquartered in Jaraguá do Sul, Brazil."
       },
       "meta": {
-        "data_coleta": "2026-12-28 21:14:28",
+        "data_coleta": "2026-12-29 18:22:50",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 47.13,
-        "pe_ratio_trailing": 31.630873,
-        "pe_ratio_forward": 25.375408,
-        "pb_ratio": 9.909588,
-        "ps_ratio": 4.856386,
-        "ev_ebitda": 23.008,
-        "ev_receita": 4.843,
+        "preco_atual": 47.44,
+        "pe_ratio_trailing": 31.838924,
+        "pe_ratio_forward": 25.542315,
+        "pb_ratio": 9.974769,
+        "ps_ratio": 4.888329,
+        "ev_ebitda": 23.032,
+        "ev_receita": 4.848,
         "eps_ttm": 1.49,
         "eps_forward": 1.85731,
-        "dividend_yield_ttm_pct": 0.85,
+        "dividend_yield_ttm_pct": 0.84,
         "dividendo_por_acao": 0.4,
         "payout_ratio_pct": 111.23,
         "peg_ratio": 2.49
@@ -638,19 +638,19 @@
         "operating_cash_flow_bi": 6.085
       },
       "mercado": {
-        "market_cap_bi": 197.749,
-        "enterprise_value_bi": 197.199,
+        "market_cap_bi": 199.05,
+        "enterprise_value_bi": 197.409,
         "acoes_em_circulacao_bi": 4.196,
         "float_acoes_bi": 1.461,
         "beta": -0.039,
         "52w_max": 54.53,
         "52w_min": 41.15,
-        "media_50d": 48.6634,
-        "media_200d": 47.6719,
-        "volume_medio_30d": 12294894,
+        "media_50d": 48.6244,
+        "media_200d": 47.6768,
+        "volume_medio_30d": 12131822,
         "short_ratio": null,
         "insider_ownership_pct": 65.17,
-        "institutional_ownership_pct": 12.85
+        "institutional_ownership_pct": 12.84
       },
       "historico_financeiro": {
         "anual": [
@@ -780,23 +780,23 @@
         "resumo_negocio": "Embraer S.A., together with its subsidiaries, engages in the design, development, manufacture, and sale of aircraft and systems worldwide. The company operates through Commercial Aviation; Defense & Security; Executive Aviation; Services & Support; and Other segments. The Commercial Aviation segment develops, produces, and sells commercial jets. The Defense & Security segment develops and produces military aircraft; and is involved in research and development of software and integrated information systems, communications, border monitoring and surveillance, space systems/satellites, and aircraft modernization services and services support, as well as command, control, communications, computer, intelligence, surveillance, and reconnaissance systems. The Executive Aviation segment develops, produces, and sells executive jets. The Service & Support segment provides field and technical support, flight operations solutions, aircraft modification, materials management, maintenance solutions, and training programs. The Other segment engages in the supply of structural parts and hydraulic systems; production of agricultural crop-spraying aircraft; development and certification of eVTOLs; creation of a maintenance and service network, and air traffic control system for eVTOLs; development and manufacture of electrical propulsion systems; cybersecurity; and software and technical products. Additionally, the company is involved in leasing of used aircraft; pilot, mechanic, and crew training; engineering services; retail trade, maintenance, and repair of computer products; information technology consulting, data processing, application service providers, and internet hosting; and fabrication of aircraft interiors. The company was formerly known as Embraer-Empresa Brasileira de Aeronáutica S.A. and changed its name to Embraer S.A. in November 2010. Embraer S.A. was founded in 1969 and is headquartered in São Paulo, Brazil."
       },
       "meta": {
-        "data_coleta": "2026-12-28 21:14:29",
+        "data_coleta": "2026-12-29 18:22:51",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 113.99,
-        "pe_ratio_trailing": 39.171818,
-        "pe_ratio_forward": 4.6604714,
-        "pb_ratio": 4.48303,
-        "ps_ratio": 1.7900985,
-        "ev_ebitda": 16.149,
-        "ev_receita": 1.845,
+        "preco_atual": 114.54,
+        "pe_ratio_trailing": 39.360825,
+        "pe_ratio_forward": 4.682958,
+        "pb_ratio": 4.5046606,
+        "ps_ratio": 1.7987359,
+        "ev_ebitda": 15.94,
+        "ev_receita": 1.821,
         "eps_ttm": 2.91,
         "eps_forward": 24.458899,
-        "dividend_yield_ttm_pct": 0.53,
+        "dividend_yield_ttm_pct": 0.52,
         "dividendo_por_acao": 0.6,
         "payout_ratio_pct": 41.05,
-        "peg_ratio": 1.31
+        "peg_ratio": 1.29
       },
       "rentabilidade": {
         "gross_margin_pct": 18.36,
@@ -826,19 +826,19 @@
         "operating_cash_flow_bi": 7.029
       },
       "mercado": {
-        "market_cap_bi": 81.142,
-        "enterprise_value_bi": 83.623,
+        "market_cap_bi": 81.533,
+        "enterprise_value_bi": 82.541,
         "acoes_em_circulacao_bi": 0.712,
         "float_acoes_bi": 0.672,
         "beta": 0.611,
         "52w_max": 116.78,
         "52w_min": 68.08,
-        "media_50d": 105.6984,
-        "media_200d": 89.77475,
-        "volume_medio_30d": 6788108,
+        "media_50d": 106.1314,
+        "media_200d": 89.9752,
+        "volume_medio_30d": 6763886,
         "short_ratio": null,
         "insider_ownership_pct": 0.0,
-        "institutional_ownership_pct": 35.78
+        "institutional_ownership_pct": 35.76
       },
       "historico_financeiro": {
         "anual": [
@@ -959,20 +959,20 @@
         "resumo_negocio": "Vale S.A., together with its subsidiaries, produces iron ore and nickel in Brazil, Asia, the Middle East, North Africa, Europe, the Americas, and Oceania. The company operates in two segments, Iron Ore Solutions and Vale Base Metals. It extracts, produces, and distributes iron ore, iron ore pellets, briquettes, nickel, copper, other ferrous products, and by-products, including gold, silver, cobalt, platinum-group metals, and other base metals, as well as low-carbon critical minerals. The company also operates logistics systems and distribution centers, such as mining complexes, railways, and maritime terminals, ports, and ships; generates energy from hydroelectric, solar, and wind sources; and engages in greenfield mineral exploration. In addition, it is involved in research; and trading activities. The company was formerly known as Companhia Vale do Rio Doce and changed its name to Vale S.A. in May 2009. Vale S.A. was founded in 1942 and is headquartered in Rio De Janeiro, Brazil."
       },
       "meta": {
-        "data_coleta": "2026-12-28 21:14:29",
+        "data_coleta": "2026-12-29 18:22:52",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 55.08,
-        "pe_ratio_trailing": 66.36145,
-        "pe_ratio_forward": 5.859864,
-        "pb_ratio": 1.2035924,
-        "ps_ratio": 1.0860746,
-        "ev_ebitda": 4.615,
-        "ev_receita": 1.498,
+        "preco_atual": 54.85,
+        "pe_ratio_trailing": 66.084335,
+        "pe_ratio_forward": 5.835395,
+        "pb_ratio": 1.1985664,
+        "ps_ratio": 1.0815393,
+        "ev_ebitda": 4.623,
+        "ev_receita": 1.5,
         "eps_ttm": 0.83,
         "eps_forward": 9.399535,
-        "dividend_yield_ttm_pct": 3.69,
+        "dividend_yield_ttm_pct": 3.7,
         "dividendo_por_acao": 2.03,
         "payout_ratio_pct": 508.19,
         "peg_ratio": 3.24
@@ -1005,19 +1005,19 @@
         "operating_cash_flow_bi": 49.852
       },
       "mercado": {
-        "market_cap_bi": 234.407,
-        "enterprise_value_bi": 323.309,
+        "market_cap_bi": 233.429,
+        "enterprise_value_bi": 323.819,
         "acoes_em_circulacao_bi": 4.256,
         "float_acoes_bi": 3.963,
         "beta": 0.739,
         "52w_max": 91.62,
         "52w_min": 54.19,
-        "media_50d": 59.999,
-        "media_200d": 73.55375,
-        "volume_medio_30d": 26382149,
+        "media_50d": 59.775,
+        "media_200d": 73.4442,
+        "volume_medio_30d": 26003983,
         "short_ratio": null,
         "insider_ownership_pct": 6.46,
-        "institutional_ownership_pct": 46.42
+        "institutional_ownership_pct": 46.53
       },
       "historico_financeiro": {
         "anual": [
@@ -1080,11 +1080,11 @@
           {
             "periodo": "2026-06-30",
             "receita_total_mi": 10498.0,
-            "lucro_bruto_mi": 3204.0,
+            "lucro_bruto_mi": null,
             "ebitda_mi": null,
-            "lucro_liquido_mi": 1375.0,
-            "lucro_operacional_mi": 2367.0,
-            "pesquisa_desenv_mi": 185.0
+            "lucro_liquido_mi": null,
+            "lucro_operacional_mi": null,
+            "pesquisa_desenv_mi": null
           },
           {
             "periodo": "2026-03-31",
@@ -1092,7 +1092,7 @@
             "lucro_bruto_mi": 3085.0,
             "ebitda_mi": null,
             "lucro_liquido_mi": 1893.0,
-            "lucro_operacional_mi": 2606.0,
+            "lucro_operacional_mi": 2594.0,
             "pesquisa_desenv_mi": 131.0
           },
           {
@@ -1116,11 +1116,11 @@
           {
             "periodo": "2025-06-30",
             "receita_total_mi": null,
-            "lucro_bruto_mi": null,
+            "lucro_bruto_mi": 2719.0,
             "ebitda_mi": null,
-            "lucro_liquido_mi": null,
-            "lucro_operacional_mi": null,
-            "pesquisa_desenv_mi": null
+            "lucro_liquido_mi": 2117.0,
+            "lucro_operacional_mi": 2174.0,
+            "pesquisa_desenv_mi": 159.0
           },
           {
             "periodo": "2025-03-31",
@@ -1147,20 +1147,20 @@
         "resumo_negocio": "Klabin S.A., together with its subsidiaries, produces and exports packaging paper and sustainable paper packaging solutions in Brazil and internationally. The company operates through Forestry, Pulp, Paper, and Packaging segments. It engages in the planting and growing of pine and eucalyptus trees, and in the forest management business. The company is also involved in the sale of commercial timber. In addition, it produces and sells hardwood (eucalyptus), softwood (pine), and fluff pulp, as well as paperboard, Kraftliner paper, recycled paper, corrugated cardboard boxes, corrugated cardboard, and industrial sacks. Klabin S.A. was founded in 1899, and is headquartered in São Paulo, Brazil."
       },
       "meta": {
-        "data_coleta": "2026-12-28 21:14:30",
+        "data_coleta": "2026-12-29 18:22:52",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 13.9,
-        "pe_ratio_trailing": 21.028744,
-        "pe_ratio_forward": 9.306125,
-        "pb_ratio": 1.7205098,
-        "ps_ratio": 4.7423844,
-        "ev_ebitda": 7.94,
-        "ev_receita": 2.466,
+        "preco_atual": 14.11,
+        "pe_ratio_trailing": 21.346443,
+        "pe_ratio_forward": 9.446721,
+        "pb_ratio": 1.7465031,
+        "ps_ratio": 4.8140316,
+        "ev_ebitda": 7.91,
+        "ev_receita": 2.457,
         "eps_ttm": 0.661,
         "eps_forward": 1.49364,
-        "dividend_yield_ttm_pct": 8.35,
+        "dividend_yield_ttm_pct": 8.22,
         "dividendo_por_acao": 1.16,
         "payout_ratio_pct": null,
         "peg_ratio": null
@@ -1193,19 +1193,19 @@
         "operating_cash_flow_bi": 5.019
       },
       "mercado": {
-        "market_cap_bi": 98.774,
-        "enterprise_value_bi": 51.364,
+        "market_cap_bi": 100.267,
+        "enterprise_value_bi": 51.169,
         "acoes_em_circulacao_bi": 1.215,
         "float_acoes_bi": 1.223,
         "beta": 0.043,
         "52w_max": 21.25,
         "52w_min": 13.48,
-        "media_50d": 16.5968,
-        "media_200d": 17.6716,
-        "volume_medio_30d": 7246710,
+        "media_50d": 16.5114,
+        "media_200d": 17.6427,
+        "volume_medio_30d": 7194874,
         "short_ratio": null,
         "insider_ownership_pct": 0.0,
-        "institutional_ownership_pct": 29.43
+        "institutional_ownership_pct": 29.5
       },
       "historico_financeiro": {
         "anual": [
@@ -1335,23 +1335,23 @@
         "resumo_negocio": "Petróleo Brasileiro S.A. - Petrobras explores, produces, and sells oil and gas in Brazil, China, the United States, the Americas, Asia, Europe, Singapore, and internationally. It operates through three segments: Exploration and Production; Refining, Transportation & Marketing; and Gas & Low Carbon Energies. The Exploration and Production segment explores, develops, and produces crude oil, natural gas liquids, and natural gas primarily for supplies to the domestic refineries. Its Refining, Transportation and Marketing segment engages in the refining, logistics, transport, acquisition, and export of crude oil; trading of oil products; and production of fertilizers, as well as holding interests in petrochemical companies. The Gas and Low Carbon Energies segment is involved in the logistic and trading of natural gas and electricity; transportation and trading of liquefied natural gas; generation of electricity through thermoelectric power plants; renewable energy business; low carbon business; and natural gas processing business, as well as production of biodiesel and its co-products. It also engages in prospecting, drilling, refining, processing, trading, and transporting crude oil from producing onshore and offshore oil fields, and shale or other rocks, as well as oil products, natural gas, and other liquid hydrocarbons. In addition, the company engages in research, development, production, transportation, distribution, and trading of energy. Petróleo Brasileiro S.A. - Petrobras was incorporated in 1953 and is headquartered in Rio De Janeiro, Brazil."
       },
       "meta": {
-        "data_coleta": "2026-12-28 21:14:30",
+        "data_coleta": "2026-12-29 18:22:53",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 41.62,
-        "pe_ratio_trailing": 3.7801995,
-        "pe_ratio_forward": 2.6770437,
-        "pb_ratio": 1.0628735,
-        "ps_ratio": 0.9639528,
-        "ev_ebitda": 3.078,
-        "ev_receita": 1.407,
-        "eps_ttm": 11.01,
-        "eps_forward": 15.547,
-        "dividend_yield_ttm_pct": 11.65,
+        "preco_atual": 42.16,
+        "pe_ratio_trailing": 3.7575758,
+        "pe_ratio_forward": 2.9142187,
+        "pb_ratio": 1.0766637,
+        "ps_ratio": 0.9764596,
+        "ev_ebitda": 3.106,
+        "ev_receita": 1.419,
+        "eps_ttm": 11.22,
+        "eps_forward": 14.467,
+        "dividend_yield_ttm_pct": 11.5,
         "dividendo_por_acao": 4.85,
         "payout_ratio_pct": 33.39,
-        "peg_ratio": 2.7
+        "peg_ratio": 2.73
       },
       "rentabilidade": {
         "gross_margin_pct": 52.09,
@@ -1381,16 +1381,16 @@
         "operating_cash_flow_bi": 222.489
       },
       "mercado": {
-        "market_cap_bi": 568.674,
-        "enterprise_value_bi": 829.756,
+        "market_cap_bi": 576.053,
+        "enterprise_value_bi": 837.36,
         "acoes_em_circulacao_bi": 5.447,
         "float_acoes_bi": 7.884,
         "beta": -0.188,
         "52w_max": 59.79,
         "52w_min": 29.53,
-        "media_50d": 45.9516,
-        "media_200d": 45.2539,
-        "volume_medio_30d": 53390186,
+        "media_50d": 45.637,
+        "media_200d": 45.22815,
+        "volume_medio_30d": 53808764,
         "short_ratio": null,
         "insider_ownership_pct": 0.0,
         "institutional_ownership_pct": 60.72
@@ -1523,20 +1523,20 @@
         "resumo_negocio": "Companhia de Saneamento do Paraná - SANEPAR provides sanitation services in Brazil. The company engages in water distribution; collection and treatment of sewage and solid waste; study, project, and construction work of new facilities; expansion of water distribution networks; and collection and treatment of sewage networks. It also provides consultancy and technical assistance services in its areas of activity. Companhia de Saneamento do Paraná - SANEPAR was founded in 1963 and is headquartered in Curitiba, Brazil."
       },
       "meta": {
-        "data_coleta": "2026-12-28 21:14:30",
+        "data_coleta": "2026-12-29 18:22:54",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 33.69,
-        "pe_ratio_trailing": 41.644,
-        "pe_ratio_forward": 6.497589,
-        "pb_ratio": 0.8207464,
-        "ps_ratio": 1.3260347,
-        "ev_ebitda": 4.353,
-        "ev_receita": 1.656,
+        "preco_atual": 33.5,
+        "pe_ratio_trailing": 41.409145,
+        "pe_ratio_forward": 6.460945,
+        "pb_ratio": 0.8161177,
+        "ps_ratio": 1.3185564,
+        "ev_ebitda": 4.311,
+        "ev_receita": 1.64,
         "eps_ttm": 0.809,
         "eps_forward": 5.185,
-        "dividend_yield_ttm_pct": 2.61,
+        "dividend_yield_ttm_pct": 2.63,
         "dividendo_por_acao": 0.88,
         "payout_ratio_pct": null,
         "peg_ratio": null
@@ -1569,19 +1569,19 @@
         "operating_cash_flow_bi": 2.942
       },
       "mercado": {
-        "market_cap_bi": 10.182,
-        "enterprise_value_bi": 12.713,
+        "market_cap_bi": 10.125,
+        "enterprise_value_bi": 12.593,
         "acoes_em_circulacao_bi": 0.302,
         "float_acoes_bi": 0.242,
         "beta": 0.142,
         "52w_max": 48.72,
         "52w_min": 29.29,
-        "media_50d": 34.8752,
-        "media_200d": 37.21235,
-        "volume_medio_30d": 2133842,
+        "media_50d": 34.7222,
+        "media_200d": 37.17565,
+        "volume_medio_30d": 2126238,
         "short_ratio": null,
         "insider_ownership_pct": 0.0,
-        "institutional_ownership_pct": 21.28
+        "institutional_ownership_pct": 21.08
       },
       "historico_financeiro": {
         "anual": [
@@ -1693,23 +1693,23 @@
         "resumo_negocio": "Companhia Energética de Minas Gerais - CEMIG, through its subsidiaries, engages in the generation, transmission, distribution, and sale of energy in Brazil. As of December 31, 2025, the company operated 32 hydro plants with a total capacity of 4,434 M, 2 wind farms with a total capacity of 71 MW, and 12 photovoltaic power stations with a total capacity of 169 MW; 365,577 miles of distribution lines; and 4,865 miles of transmission lines. It is also involved in the acquisition, transportation, and distribution of gas and its sub products and derivatives; sale and trading of energy; construction, implementation, operation and maintenance of electricity transmission; marketing and intermediation of energy-related business; installation, operation, maintenance and rental of solar plants; and distributed generation, account services, cogeneration, energy efficiency, and supply and storage management activities. The company was incorporated in 1952 and is headquartered in Belo Horizonte, Brazil."
       },
       "meta": {
-        "data_coleta": "2026-12-28 21:14:31",
+        "data_coleta": "2026-12-29 18:22:54",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 10.8,
-        "pe_ratio_trailing": 6.835443,
-        "pe_ratio_forward": 10.163558,
-        "pb_ratio": 1.0057739,
-        "ps_ratio": 0.6976776,
-        "ev_ebitda": 5.693,
-        "ev_receita": 1.154,
-        "eps_ttm": 1.58,
-        "eps_forward": 1.06262,
-        "dividend_yield_ttm_pct": 11.57,
-        "dividendo_por_acao": 1.25,
+        "preco_atual": 10.89,
+        "pe_ratio_trailing": 6.7222223,
+        "pe_ratio_forward": 10.021903,
+        "pb_ratio": 1.0141554,
+        "ps_ratio": 0.7034916,
+        "ev_ebitda": 5.67,
+        "ev_receita": 1.149,
+        "eps_ttm": 1.62,
+        "eps_forward": 1.08662,
+        "dividend_yield_ttm_pct": 12.58,
+        "dividendo_por_acao": 1.37,
         "payout_ratio_pct": 79.06,
-        "peg_ratio": 3.56
+        "peg_ratio": 3.54
       },
       "rentabilidade": {
         "gross_margin_pct": 12.72,
@@ -1739,19 +1739,19 @@
         "operating_cash_flow_bi": 3.86
       },
       "mercado": {
-        "market_cap_bi": 30.895,
-        "enterprise_value_bi": 51.104,
+        "market_cap_bi": 31.153,
+        "enterprise_value_bi": 50.903,
         "acoes_em_circulacao_bi": 1.904,
         "float_acoes_bi": 2.373,
         "beta": 0.086,
         "52w_max": 13.87,
         "52w_min": 9.86,
-        "media_50d": 10.9558,
-        "media_200d": 11.34845,
-        "volume_medio_30d": 18434918,
+        "media_50d": 10.9366,
+        "media_200d": 11.3415,
+        "volume_medio_30d": 18393435,
         "short_ratio": null,
         "insider_ownership_pct": 0.0,
-        "institutional_ownership_pct": 52.52
+        "institutional_ownership_pct": 52.59
       },
       "historico_financeiro": {
         "anual": [
@@ -1872,20 +1872,20 @@
         "resumo_negocio": "Transmissora Aliança de Energia Elétrica S.A., together with its subsidiaries, engages in the construction, operation, and maintenance of electric power transmission lines in Brazil. It operates approximately a total length of 15,319 kilometers (km) of transmission lines, which include 14,677 km of transmission lines in operation and 642 km of lines under construction; 113 substations with voltage between 230 and 525KV; and one system operation center located in Rio de Janeiro. The company was founded in 2000 is headquartered in Rio De Janeiro, Brazil."
       },
       "meta": {
-        "data_coleta": "2026-12-28 21:14:31",
+        "data_coleta": "2026-12-29 18:22:55",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 38.65,
-        "pe_ratio_trailing": 35.458717,
-        "pe_ratio_forward": 9.602461,
-        "pb_ratio": 1.6188482,
-        "ps_ratio": 9.916947,
-        "ev_ebitda": 10.364,
-        "ev_receita": 6.623,
+        "preco_atual": 38.92,
+        "pe_ratio_trailing": 35.70642,
+        "pe_ratio_forward": 9.66954,
+        "pb_ratio": 1.630157,
+        "ps_ratio": 9.986223,
+        "ev_ebitda": 10.308,
+        "ev_receita": 6.587,
         "eps_ttm": 1.09,
         "eps_forward": 4.02501,
-        "dividend_yield_ttm_pct": 8.07,
+        "dividend_yield_ttm_pct": 8.02,
         "dividendo_por_acao": 3.12,
         "payout_ratio_pct": null,
         "peg_ratio": null
@@ -1918,19 +1918,19 @@
         "operating_cash_flow_bi": 1.829
       },
       "mercado": {
-        "market_cap_bi": 39.945,
-        "enterprise_value_bi": 26.676,
+        "market_cap_bi": 40.224,
+        "enterprise_value_bi": 26.531,
         "acoes_em_circulacao_bi": 0.344,
         "float_acoes_bi": 0.344,
         "beta": -0.014,
         "52w_max": 46.91,
         "52w_min": 36.8,
-        "media_50d": 40.8024,
-        "media_200d": 40.8672,
-        "volume_medio_30d": 2510927,
+        "media_50d": 40.6562,
+        "media_200d": 40.84585,
+        "volume_medio_30d": 2503167,
         "short_ratio": null,
         "insider_ownership_pct": 0.0,
-        "institutional_ownership_pct": 16.61
+        "institutional_ownership_pct": 16.64
       },
       "historico_financeiro": {
         "anual": [
@@ -2051,18 +2051,18 @@
         "resumo_negocio": "Amazon.com, Inc. engages in the retail sale of consumer products, advertising, and subscriptions service through online and physical stores in North America and internationally. The company operates through three segments: North America, International, and Amazon Web Services (AWS). It also manufactures and sells electronic devices, including Kindle, fire tablets, fire TVs, echo, ring, blink, and eero; and develops and produces media content. In addition, the company offers programs that enable sellers to sell their products in its stores; and programs that allow authors, independent publishers, musicians, filmmakers, Twitch streamers, skill and app developers, and others to publish and sell content. Further, it provides compute, storage, Artificial intelligence, database, analytics, machine learning, and other services, as well as advertising services through programs, such as sponsored ads, display, and video advertising. Additionally, the company offers Amazon Prime, a membership program. The company's products offered through its stores include merchandise and content purchased for resale and products offered by third-party sellers. It serves consumers, sellers, developers, enterprises, content creators, advertisers, and employees. The company was incorporated in 1994 and is headquartered in Seattle, Washington."
       },
       "meta": {
-        "data_coleta": "2026-12-28 21:14:32",
+        "data_coleta": "2026-12-29 18:22:55",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 274.04,
-        "pe_ratio_trailing": 22.153599,
-        "pe_ratio_forward": 25.069183,
-        "pb_ratio": 4.8283033,
-        "ps_ratio": 3.7158616,
-        "ev_ebitda": 17.177,
-        "ev_receita": 3.957,
-        "eps_ttm": 12.37,
+        "preco_atual": 272.895,
+        "pe_ratio_trailing": 22.043213,
+        "pe_ratio_forward": 24.964437,
+        "pb_ratio": 4.8081293,
+        "ps_ratio": 3.7003355,
+        "ev_ebitda": 17.167,
+        "ev_receita": 3.955,
+        "eps_ttm": 12.38,
         "eps_forward": 10.93135,
         "dividend_yield_ttm_pct": 0.0,
         "dividendo_por_acao": null,
@@ -2097,16 +2097,16 @@
         "operating_cash_flow_bi": 168.3
       },
       "mercado": {
-        "market_cap_bi": 2963.233,
-        "enterprise_value_bi": 3155.686,
+        "market_cap_bi": 2950.851,
+        "enterprise_value_bi": 3153.847,
         "acoes_em_circulacao_bi": 10.813,
         "float_acoes_bi": 9.839,
         "beta": 1.46,
         "52w_max": 287.2,
         "52w_min": 196.0,
-        "media_50d": 257.6982,
-        "media_200d": 250.88835,
-        "volume_medio_30d": 43475220,
+        "media_50d": 258.0838,
+        "media_200d": 251.2109,
+        "volume_medio_30d": 43274596,
         "short_ratio": 2.48,
         "insider_ownership_pct": 8.86,
         "institutional_ownership_pct": 69.12
@@ -2221,23 +2221,23 @@
         "resumo_negocio": "McDonald's Corporation owns, operates, and franchises restaurants under the McDonald's brand in the United States and internationally. It offers food and beverages, including hamburgers and cheeseburgers, various chicken sandwiches, fries, shakes, frozen desserts, sundaes, soft serve cones, cookies, pies, soft drinks, coffee, and other beverages; and full or limited breakfast, as well as sells various other products during limited-time promotions. The company owns and operates franchised restaurants under various structures, including conventional franchise, developmental license, or affiliate. McDonald's Corporation was founded in 1940 and is based in Chicago, Illinois."
       },
       "meta": {
-        "data_coleta": "2026-12-28 21:14:32",
+        "data_coleta": "2026-12-29 18:22:56",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 287.86,
-        "pe_ratio_trailing": 22.773733,
-        "pe_ratio_forward": 21.129198,
-        "pb_ratio": -592.3045,
-        "ps_ratio": 7.312907,
-        "ev_ebitda": 16.977,
-        "ev_receita": 9.212,
+        "preco_atual": 288.65,
+        "pe_ratio_trailing": 22.836233,
+        "pe_ratio_forward": 21.187187,
+        "pb_ratio": -593.93005,
+        "ps_ratio": 7.332977,
+        "ev_ebitda": 17.014,
+        "ev_receita": 9.232,
         "eps_ttm": 12.64,
         "eps_forward": 13.6238,
-        "dividend_yield_ttm_pct": 2.68,
+        "dividend_yield_ttm_pct": 2.67,
         "dividendo_por_acao": 7.72,
         "payout_ratio_pct": 58.86,
-        "peg_ratio": 4.18
+        "peg_ratio": 4.19
       },
       "rentabilidade": {
         "gross_margin_pct": 57.62,
@@ -2267,16 +2267,16 @@
         "operating_cash_flow_bi": 10.951
       },
       "mercado": {
-        "market_cap_bi": 203.167,
-        "enterprise_value_bi": 255.931,
+        "market_cap_bi": 203.725,
+        "enterprise_value_bi": 256.482,
         "acoes_em_circulacao_bi": 0.706,
         "float_acoes_bi": 0.705,
         "beta": 0.399,
         "52w_max": 341.75,
         "52w_min": 229.2,
-        "media_50d": 271.7842,
-        "media_200d": 274.7721,
-        "volume_medio_30d": 5118561,
+        "media_50d": 272.6904,
+        "media_200d": 274.5916,
+        "volume_medio_30d": 5069385,
         "short_ratio": 2.99,
         "insider_ownership_pct": 0.33,
         "institutional_ownership_pct": 76.06
@@ -2382,23 +2382,23 @@
         "resumo_negocio": "The Coca-Cola Company, a beverage company, manufactures and sells various nonalcoholic beverages in the United States and internationally. The company provides Trademark Coca-Cola, sparkling soft drinks and flavors; water, sports, coffee, and tea; juice, value-added dairy, and plant-based beverages; and emerging beverages. It also offers beverage concentrates and syrups, as well as fountain syrups to fountain retailers comprising restaurants and convenience stores. The company sells its products under the Coca-Cola, Diet Coke/Coca-Cola Light, Coca-Cola Zero Sugar, caffeine free Diet Coke, Cherry Coke, Fanta, Sprite, Simply, Fanta Orange, Fanta Zero Orange, Fanta Zero Sugar, Fanta Apple, Sprite Zero Sugar, Simply Orange, Simply Apple, Simply Grapefruit, Fresca, Schweppes, Thums Up, Aquarius, Ayataka, BODYARMOR, Ciel, Costa, Crystal, Dasani, Fuze Tea, Georgia, glacéau smartwater, glacéau vitaminwater, Gold Peak, I LOHAS, Powerade, Topo Chico, Core Power, Del Valle, fairlife, innocent, Maaza, Minute Maid, Minute Maid Pulpy, Santa Clara, and dogadan brands. It operates through a network of independent bottling partners, distributors, wholesalers, and retailers, as well as through bottling and distribution operators. The Coca-Cola Company was founded in 1886 and is headquartered in Atlanta, Georgia."
       },
       "meta": {
-        "data_coleta": "2026-12-28 21:14:33",
+        "data_coleta": "2026-12-29 18:22:57",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 94.86,
-        "pe_ratio_trailing": 27.818182,
-        "pe_ratio_forward": 26.844841,
-        "pb_ratio": 10.9197645,
-        "ps_ratio": 7.9930754,
-        "ev_ebitda": 24.806,
-        "ev_receita": 8.476,
+        "preco_atual": 94.68,
+        "pe_ratio_trailing": 27.765396,
+        "pe_ratio_forward": 26.793901,
+        "pb_ratio": 10.899044,
+        "ps_ratio": 7.977908,
+        "ev_ebitda": 25.001,
+        "ev_receita": 8.542,
         "eps_ttm": 3.41,
         "eps_forward": 3.53364,
-        "dividend_yield_ttm_pct": 2.23,
+        "dividend_yield_ttm_pct": 2.24,
         "dividendo_por_acao": 2.12,
         "payout_ratio_pct": 61.95,
-        "peg_ratio": 2.57
+        "peg_ratio": 2.59
       },
       "rentabilidade": {
         "gross_margin_pct": 62.32,
@@ -2428,16 +2428,16 @@
         "operating_cash_flow_bi": 16.227
       },
       "mercado": {
-        "market_cap_bi": 408.078,
-        "enterprise_value_bi": 432.724,
+        "market_cap_bi": 407.304,
+        "enterprise_value_bi": 436.122,
         "acoes_em_circulacao_bi": 4.302,
         "float_acoes_bi": 3.873,
         "beta": 0.262,
         "52w_max": 100.56,
         "52w_min": 67.27,
-        "media_50d": 95.054,
-        "media_200d": 85.71115,
-        "volume_medio_30d": 18541490,
+        "media_50d": 95.1112,
+        "media_200d": 85.7974,
+        "volume_medio_30d": 18472161,
         "short_ratio": 2.74,
         "insider_ownership_pct": 9.91,
         "institutional_ownership_pct": 68.32
@@ -2570,15 +2570,15 @@
         "resumo_negocio": "Berkshire Hathaway Inc., together with its subsidiaries, engages in the insurance, freight rail transportation, and utility businesses. The company provides property, casualty, life, accident, and health insurance and reinsurance; operates railroad systems in North America; generates, transmits, stores, and distributes electricity from natural gas, coal, wind, solar, hydroelectric, nuclear, and geothermal sources; operates natural gas distribution and storage facilities, interstate pipelines, liquefied natural gas facilities, and compressor and meter stations; and holds interest in coal mining assets. It manufactures boxed chocolates and other confectionery products; specialty chemicals, metal cutting tools, and components for aerospace and power generation applications; prefabricated and site-built residential homes, flooring products; insulation, roofing, and engineered products; building and engineered components; paints and coatings; and bricks and masonry products, as well as offers manufactured and site-built home construction, and related lending and financial services. In addition, the company provides recreational vehicles, apparel, footwear, toys, jewelry, custom picture framing products, alkaline batteries, logistics services, and professional aviation training and shared aircraft ownership programs; castings, forgings, fasteners/fastener systems, aerostructures, and precision components; and cobalt, nickel, and titanium alloys. Further, it distributes televisions and information, and grocery and non-food consumer products; franchises and services quick service restaurants; and distributes electronic components. Additionally, it retails automobiles; furniture, bedding, and accessories; household appliances, electronics, and floor coverings; watches, home decor and repair services; sells kitchenware; and motorcycle clothing and equipment. The company was incorporated in 1998 and is headquartered in Omaha, Nebraska."
       },
       "meta": {
-        "data_coleta": "2026-12-28 21:14:33",
+        "data_coleta": "2026-12-29 18:22:57",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 589.22,
-        "pe_ratio_trailing": 16.490904,
-        "pe_ratio_forward": 25.824158,
-        "pb_ratio": 0.0010984446,
-        "ps_ratio": 3.1662354,
+        "preco_atual": 589.29,
+        "pe_ratio_trailing": 16.492863,
+        "pe_ratio_forward": 25.827225,
+        "pb_ratio": 0.0010985751,
+        "ps_ratio": 3.1666117,
         "ev_ebitda": -2.04,
         "ev_receita": -0.616,
         "eps_ttm": 35.73,
@@ -2616,16 +2616,16 @@
         "operating_cash_flow_bi": 45.106
       },
       "mercado": {
-        "market_cap_bi": 1251.809,
-        "enterprise_value_bi": -243.559,
+        "market_cap_bi": 1251.958,
+        "enterprise_value_bi": -243.557,
         "acoes_em_circulacao_bi": 1.404,
         "float_acoes_bi": 0.001,
         "beta": 0.549,
         "52w_max": 596.92,
         "52w_min": 464.01,
-        "media_50d": 566.5332,
-        "media_200d": 511.39835,
-        "volume_medio_30d": 4979441,
+        "media_50d": 567.8034,
+        "media_200d": 511.88486,
+        "volume_medio_30d": 4979182,
         "short_ratio": 2.67,
         "insider_ownership_pct": 0.28,
         "institutional_ownership_pct": 67.55
@@ -2749,23 +2749,23 @@
         "resumo_negocio": "Bank of America Corporation, through its subsidiaries, provides various financial products and services for individual consumers, small and middle-market businesses, institutional investors, large corporations, and governments worldwide. It operates through four segments: Consumer Banking, Global Wealth & Investment Management (GWIM), Global Banking, and Global Markets. The Consumer Banking segment offers traditional and money market savings accounts, certificates of deposit and IRAs, checking accounts, and investment accounts and products; credit and debit cards; residential mortgages and home equity loans; and direct and indirect loans. The GWIM segment provides investment management, brokerage, banking, and trust and retirement products and services; wealth management solutions; and customized solutions, including specialty asset management services. The Global Banking segment offers lending products and services, including commercial loans, leases, commitment facilities, trade finance, and commercial real estate and asset-based lending; treasury solutions, and underwriting and advisory services. The Global Markets segment provides market-making, financing, securities clearing, settlement, and custody services; securities and derivative products; and risk management products using interest rate, equity, credit, currency and commodity derivatives, foreign exchange, fixed-income, and mortgage-related products. Bank of America Corporation was founded in 1784 and is based in Charlotte, North Carolina."
       },
       "meta": {
-        "data_coleta": "2026-12-28 21:14:34",
+        "data_coleta": "2026-12-29 18:22:58",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 47.215,
-        "pe_ratio_trailing": 11.2684965,
-        "pe_ratio_forward": 9.165861,
-        "pb_ratio": 1.2027767,
-        "ps_ratio": 2.8360686,
+        "preco_atual": 47.185,
+        "pe_ratio_trailing": 11.261336,
+        "pe_ratio_forward": 9.160038,
+        "pb_ratio": 1.2020125,
+        "ps_ratio": 2.8342667,
         "ev_ebitda": null,
-        "ev_receita": 2.533,
+        "ev_receita": 2.519,
         "eps_ttm": 4.19,
         "eps_forward": 5.15118,
         "dividend_yield_ttm_pct": 2.71,
         "dividendo_por_acao": 1.28,
         "payout_ratio_pct": 27.62,
-        "peg_ratio": 2.44
+        "peg_ratio": 2.43
       },
       "rentabilidade": {
         "gross_margin_pct": 0.0,
@@ -2795,16 +2795,16 @@
         "operating_cash_flow_bi": 41.369
       },
       "mercado": {
-        "market_cap_bi": 325.793,
-        "enterprise_value_bi": 290.939,
+        "market_cap_bi": 325.586,
+        "enterprise_value_bi": 289.421,
         "acoes_em_circulacao_bi": 6.9,
         "float_acoes_bi": 6.873,
         "beta": 1.187,
         "52w_max": 65.23,
         "52w_min": 43.55,
-        "media_50d": 48.7078,
-        "media_200d": 54.1681,
-        "volume_medio_30d": 41073251,
+        "media_50d": 48.6184,
+        "media_200d": 54.1686,
+        "volume_medio_30d": 40851701,
         "short_ratio": 0.0,
         "insider_ownership_pct": 6.73,
         "institutional_ownership_pct": 71.8
@@ -2937,23 +2937,23 @@
         "resumo_negocio": "Apple Inc. designs, manufactures, and markets smartphones, personal computers, tablets, wearables, and accessories. The company offers iPhone, a line of smartphones; Mac, a line of personal computers; iPad, a line of multi-purpose tablets; and wearables, home, and accessories, including Apple Watch, AirPods, Beats products, Apple Vision Pro, Apple TV 4K, HomePod, and Apple HomeView, as well as Apple branded and third-party accessories. It also provides advertising services comprising third-party licensing arrangements and own advertising platforms; AppleCare and cloud services; and payment services, including Apple Card and Apple Pay. In addition, the company operates App Store that allow customers to discover and download applications and digital content, such as books, music, video, games, and podcasts. Further, it provides digital content through subscription-based services, including Apple Arcade, a game service; Apple Fitness+, a personalized fitness service; Apple Music, which offers users a curated listening experience; Apple News+, a news and magazine service; and Apple TV, which offers original content and live sports. The company sells its products and resells third-party products through its retail and online stores, and direct sales force; its services through its various service platforms; and third-party cellular network carriers and other resellers. It serves consumer, small and mid-sized business, education, enterprise, and government markets. The company operates in North and South America, European countries, India, the Middle East, Africa, China mainland, Hong Kong, Taiwan, Japan, Australia, New Zealand, and rest of Asia. The company was formerly known as Apple Computer, Inc. and changed its name to Apple Inc. in January 2007. Apple Inc. was founded in 1976 and is headquartered in Cupertino, California."
       },
       "meta": {
-        "data_coleta": "2026-12-28 21:14:34",
+        "data_coleta": "2026-12-29 18:22:59",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 343.76,
-        "pe_ratio_trailing": 38.28063,
-        "pe_ratio_forward": 32.51319,
-        "pb_ratio": 44.568913,
-        "ps_ratio": 10.432807,
-        "ev_ebitda": 29.513,
-        "ev_receita": 10.57,
+        "preco_atual": 343.26,
+        "pe_ratio_trailing": 38.22495,
+        "pe_ratio_forward": 32.4659,
+        "pb_ratio": 44.504086,
+        "ps_ratio": 10.417633,
+        "ev_ebitda": 29.351,
+        "ev_receita": 10.512,
         "eps_ttm": 8.98,
         "eps_forward": 10.57294,
         "dividend_yield_ttm_pct": 0.31,
         "dividendo_por_acao": 1.08,
         "payout_ratio_pct": 11.8,
-        "peg_ratio": 3.9
+        "peg_ratio": 3.88
       },
       "rentabilidade": {
         "gross_margin_pct": 48.79,
@@ -2983,16 +2983,16 @@
         "operating_cash_flow_bi": 145.097
       },
       "mercado": {
-        "market_cap_bi": 4995.583,
-        "enterprise_value_bi": 5061.096,
+        "market_cap_bi": 4988.317,
+        "enterprise_value_bi": 5033.34,
         "acoes_em_circulacao_bi": 14.532,
         "float_acoes_bi": 14.508,
         "beta": 1.071,
         "52w_max": 360.83,
         "52w_min": 243.42,
-        "media_50d": 345.6886,
-        "media_200d": 312.31204,
-        "volume_medio_30d": 44356241,
+        "media_50d": 345.7238,
+        "media_200d": 312.75204,
+        "volume_medio_30d": 44106258,
         "short_ratio": 3.54,
         "insider_ownership_pct": 1.69,
         "institutional_ownership_pct": 66.54
@@ -3107,19 +3107,19 @@
         "resumo_negocio": "Microsoft Corporation, a technology company, develops and supports a portfolio of technology solutions for individuals and businesses worldwide. Its products include operating systems, server applications, business solution applications, software development tools, desktop and server management tools, and video games; and devices, such as PCs, tablets, gaming and entertainment consoles, other intelligent devices, and related accessories. The company's Productivity and Business Processes segment offers Microsoft 365 Commercial, Enterprise Mobility + Security, Power BI, Exchange, SharePoint, Microsoft Teams, Microsoft 365 Security and Compliance, Microsoft 365 Copilot, and Windows Commercial on-premises and Office licensed on-premises. This segment also provides Microsoft 365 Consumer products and cloud services; LinkedIn, including talent solutions, marketing solutions, subscriptions, and sales solutions; Dynamics 365, a set of cloud-based applications; and on-premises ERP and CRM applications. Its Intelligent Cloud segment offers server products and cloud services; cloud and AI consumption-based services, GitHub cloud services, health and life sciences cloud services, as well as virtual desktop offerings, and other cloud services; SQL Server, Windows Server, Visual Studio, System Center, and related client access licenses; and enterprise support services, industry solutions, Microsoft partner network, and learning experience. The company's More Personal Computing segment provides Windows OEM licensing and devices comprising Surface and PC accessories; XBOX hardware, and XBOX first- and third-party content and services; XBOX Game Pass and other subscriptions; XBOX Cloud Gaming, advertising, and other cloud services; and search advertising consisting of Bing, Copilot, Microsoft News, Microsoft Edge, and third-party affiliates. It sells its products through partners and retail networks. The company was founded in 1975 and is headquartered in Redmond, Washington."
       },
       "meta": {
-        "data_coleta": "2026-12-28 21:14:35",
+        "data_coleta": "2026-12-29 18:22:59",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 463.73,
-        "pe_ratio_trailing": 24.203028,
-        "pe_ratio_forward": 19.140402,
-        "pb_ratio": 7.3200107,
-        "ps_ratio": 9.9402485,
-        "ev_ebitda": 17.185,
-        "ev_receita": 10.203,
+        "preco_atual": 459.815,
+        "pe_ratio_trailing": 23.998695,
+        "pe_ratio_forward": 18.941322,
+        "pb_ratio": 7.258212,
+        "ps_ratio": 9.856329,
+        "ev_ebitda": 17.08,
+        "ev_receita": 10.141,
         "eps_ttm": 19.16,
-        "eps_forward": 24.22781,
+        "eps_forward": 24.27576,
         "dividend_yield_ttm_pct": 0.85,
         "dividendo_por_acao": 3.92,
         "payout_ratio_pct": 19.0,
@@ -3153,16 +3153,16 @@
         "operating_cash_flow_bi": 195.878
       },
       "mercado": {
-        "market_cap_bi": 3443.749,
-        "enterprise_value_bi": 3534.707,
+        "market_cap_bi": 3414.676,
+        "enterprise_value_bi": 3513.171,
         "acoes_em_circulacao_bi": 7.426,
         "float_acoes_bi": 7.416,
         "beta": 1.057,
         "52w_max": 559.15,
         "52w_min": 349.2,
-        "media_50d": 495.6548,
-        "media_200d": 450.47046,
-        "volume_medio_30d": 25915177,
+        "media_50d": 494.1406,
+        "media_200d": 450.7798,
+        "volume_medio_30d": 25748801,
         "short_ratio": 2.64,
         "insider_ownership_pct": 0.12,
         "institutional_ownership_pct": 76.97
@@ -3268,20 +3268,20 @@
         "resumo_negocio": "NVIDIA Corporation operates as a data center scale AI infrastructure company in the United States, Taiwan, China, Hong Kong, Europe, and internationally. It operates through Compute & Networking, and Graphics segments. The Compute & Networking segment provides data center accelerated computing and networking platforms and artificial intelligence solutions and software, and automotive platforms and autonomous and electric vehicle solutions, including software. The Graphics segment offers GeForce GPUs for gaming and PCs; Quadro/NVIDIA RTX GPUs for enterprise workstation graphics. The company's products are used in gaming, professional visualization, data center, and automotive markets. It sells its products to original equipment manufacturers, original device manufacturers, system integrators and distributors, independent software vendors, cloud service providers, add-in board manufacturers, distributors, automotive manufacturers and tier-1 automotive suppliers, and other ecosystem participants. It has a collaboration with Cisco to develop Ultra-Dense Small Form Factor Pluggable (USFP), a high-density optical module pluggable transceiver. It has a collaboration with ChipAgents to develop Build-A-Chip-Bench, a benchmark for AI agents carrying chip design tasks and The Company has a strategic alliance with MediaTek to build the next generations of AI computing platforms. NVIDIA Corporation was incorporated in 1993 and is headquartered in Santa Clara, California."
       },
       "meta": {
-        "data_coleta": "2026-12-28 21:14:35",
+        "data_coleta": "2026-12-29 18:23:00",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 141.85,
-        "pe_ratio_trailing": 15.236305,
-        "pe_ratio_forward": 8.524317,
-        "pb_ratio": 12.800036,
-        "ps_ratio": 9.40941,
-        "ev_ebitda": 13.836,
-        "ev_receita": 9.303,
+        "preco_atual": 139.8895,
+        "pe_ratio_trailing": 15.025723,
+        "pe_ratio_forward": 8.406502,
+        "pb_ratio": 12.623128,
+        "ps_ratio": 9.279364,
+        "ev_ebitda": 13.837,
+        "ev_receita": 9.304,
         "eps_ttm": 9.31,
         "eps_forward": 16.64063,
-        "dividend_yield_ttm_pct": 0.7,
+        "dividend_yield_ttm_pct": 0.71,
         "dividendo_por_acao": 1.0,
         "payout_ratio_pct": 5.59,
         "peg_ratio": 0.16
@@ -3314,16 +3314,16 @@
         "operating_cash_flow_bi": 158.863
       },
       "mercado": {
-        "market_cap_bi": 3404.4,
-        "enterprise_value_bi": 3365.902,
+        "market_cap_bi": 3357.348,
+        "enterprise_value_bi": 3366.382,
         "acoes_em_circulacao_bi": 24.0,
         "float_acoes_bi": 23.085,
         "beta": 2.318,
         "52w_max": 243.37,
         "52w_min": 118.25,
-        "media_50d": 167.2102,
-        "media_200d": 198.06854,
-        "volume_medio_30d": 234132043,
+        "media_50d": 165.7026,
+        "media_200d": 197.8621,
+        "volume_medio_30d": 234761951,
         "short_ratio": 1.1,
         "insider_ownership_pct": 4.05,
         "institutional_ownership_pct": 71.94
@@ -3447,20 +3447,20 @@
         "resumo_negocio": "Chevron Corporation, through its subsidiaries, engages in the integrated energy and chemicals operations. It operates through Upstream and Downstream segments. The Upstream segment engages in the exploration for, development, production, and transportation of crude oil and natural gas; processing, liquefaction, transportation, and regasification of liquefied natural gas; transportation of crude oil through pipelines; transportation, storage, and marketing of natural gas; carbon capture and storage; and operation of a gas-to-liquids plant. The Downstream segment refines crude oil into petroleum products; markets crude oil, refined products, and lubricants; manufactures and markets renewable fuels; transports crude oil and refined products through pipeline, marine vessel, motor equipment, and rail car; and manufactures and markets commodity petrochemicals, plastics for industrial uses, and fuel and lubricant additives. The company operates in North America, South America, Europe, Africa, Asia, and Australia. The company was formerly known as ChevronTexaco Corporation and changed its name to Chevron Corporation in May 2005. Chevron Corporation was founded in 1879 and is headquartered in Houston, Texas."
       },
       "meta": {
-        "data_coleta": "2026-12-28 21:14:36",
+        "data_coleta": "2026-12-29 18:23:00",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 213.22,
-        "pe_ratio_trailing": 15.350612,
-        "pe_ratio_forward": 13.118898,
-        "pb_ratio": 2.1409564,
-        "ps_ratio": 1.831359,
-        "ev_ebitda": 7.499,
-        "ev_receita": 1.918,
-        "eps_ttm": 13.89,
-        "eps_forward": 16.25289,
-        "dividend_yield_ttm_pct": 3.34,
+        "preco_atual": 215.05,
+        "pe_ratio_trailing": 15.789281,
+        "pe_ratio_forward": 13.231485,
+        "pb_ratio": 2.1593316,
+        "ps_ratio": 1.847077,
+        "ev_ebitda": 7.616,
+        "ev_receita": 1.947,
+        "eps_ttm": 13.62,
+        "eps_forward": 16.2529,
+        "dividend_yield_ttm_pct": 3.31,
         "dividendo_por_acao": 7.12,
         "payout_ratio_pct": 51.76,
         "peg_ratio": 0.72
@@ -3493,16 +3493,16 @@
         "operating_cash_flow_bi": 51.95
       },
       "mercado": {
-        "market_cap_bi": 416.046,
-        "enterprise_value_bi": 435.616,
+        "market_cap_bi": 419.617,
+        "enterprise_value_bi": 442.407,
         "acoes_em_circulacao_bi": 1.951,
         "float_acoes_bi": 1.858,
         "beta": 0.486,
         "52w_max": 236.48,
-        "52w_min": 150.09,
-        "media_50d": 214.3478,
-        "media_200d": 199.0728,
-        "volume_medio_30d": 7947743,
+        "52w_min": 151.25,
+        "media_50d": 214.2256,
+        "media_200d": 199.154,
+        "volume_medio_30d": 7951679,
         "short_ratio": 3.21,
         "insider_ownership_pct": 4.83,
         "institutional_ownership_pct": 72.28
@@ -3608,20 +3608,20 @@
         "resumo_negocio": "AstraZeneca PLC, a biopharmaceutical company, focuses on the discovery, development, manufacture, and commercialization of prescription medicines. The company offers Imjudo, Datroway, Iressa, Tagrisso, Imfinzi, Lynparza, Calquence, Enhertu, Orpathys, Truqap, Zoladex, Faslodex, Crestor, Andexxa, Onglyza, Symlin, XIGDUO XR, Atacand, Atacand HCT, Atacand Plus, Farxiga/Forxiga, Plendil, Modip, Splendil, Munobal, Flodil, Tenormin, Tenormine, Prenormine, Atenol, Zestril, Brilinta/Brilique, Komboglyze, Qtern, Wainua, Byetta, Lokelma, Seloken ZOK, Toprol-XL, Betaloc ZOK, XIGDUO, Accolate, Accoleit, Vanticon, Bricanyl Respules, Eklira Genuair/Tudorza/Bretaris, Pulmicort Turbuhaler, Symbicort Turbuhaler, Airsupra, Bricanyl Turbuhaler, Fasenra, Rhinocort, Tezspire, Bevespi Aerosphere, Daliresp/Daxas, Oxis Turbuhaler, Saphnelo, Breztri Aerosphere, Duaklir Genuair, Pulmicort Respules, and Symbicort pMDI. It also provides Beyfortus, Kavigale, Evusheld, Fluenz/FluMist, Synagis, Kanuma, Ultomiris, Koselugo, Voydeya, Soliris, Strensiq, Nexium, and other medicines. The company offers its products for ocology, cardiovascular, renal and metabolism, respiratory & immunology, vaccines and immune, and therapies for rare diseases. It serves primary and specialty care physicians through distributors and local representative offices in the United Kingdom, USA, rest of Europe, Asia, Africa, and Australasia. It has a strategic agreement with Tempus and Pathos to develop the multimodal foundation model in oncology; CSPC Pharmaceutical Group Limited to advance the discovery and development of oral candidates; Nucs AI Inc. to develop AI-driven Response Prediction for Therapeutic Radioconjugates; and Carterra, Inc. to advances lab-in-the-loop drug discovery through new scientific research collaboration. The company was formerly known as Zeneca Group PLC and changed its name to AstraZeneca PLC in April 1999. AstraZeneca PLC was incorporated in 1992 and is based in Cambridge, the United Kingdom."
       },
       "meta": {
-        "data_coleta": "2026-12-28 21:14:36",
+        "data_coleta": "2026-12-29 18:23:01",
         "fonte_principal": "Yahoo Finance via yfinance"
       },
       "valuation": {
-        "preco_atual": 178.21,
-        "pe_ratio_trailing": 25.206507,
-        "pe_ratio_forward": 15.836202,
-        "pb_ratio": 5.3434677,
-        "ps_ratio": 4.4304676,
-        "ev_ebitda": 14.241,
-        "ev_receita": 4.858,
-        "eps_ttm": 7.07,
+        "preco_atual": 176.7,
+        "pe_ratio_trailing": 24.7479,
+        "pe_ratio_forward": 15.702019,
+        "pb_ratio": 5.2981915,
+        "ps_ratio": 4.392927,
+        "ev_ebitda": 14.22,
+        "ev_receita": 4.851,
+        "eps_ttm": 7.14,
         "eps_forward": 11.25333,
-        "dividend_yield_ttm_pct": 1.8,
+        "dividend_yield_ttm_pct": 1.81,
         "dividendo_por_acao": 3.2,
         "payout_ratio_pct": 45.38,
         "peg_ratio": 0.56
@@ -3654,19 +3654,19 @@
         "operating_cash_flow_bi": 13.232
       },
       "mercado": {
-        "market_cap_bi": 276.39,
-        "enterprise_value_bi": 303.052,
+        "market_cap_bi": 274.048,
+        "enterprise_value_bi": 302.602,
         "acoes_em_circulacao_bi": 1.551,
         "float_acoes_bi": 1.543,
         "beta": 0.16,
         "52w_max": 212.71,
         "52w_min": 153.41,
-        "media_50d": 179.6226,
-        "media_200d": 177.69795,
-        "volume_medio_30d": 2539235,
+        "media_50d": 179.8526,
+        "media_200d": 177.62634,
+        "volume_medio_30d": 2505583,
         "short_ratio": 1.43,
         "insider_ownership_pct": 0.05,
-        "institutional_ownership_pct": 67.55
+        "institutional_ownership_pct": 67.89
       },
       "historico_financeiro": {
         "anual": [
